@@ -1,0 +1,2173 @@
+payment_id,policy_id,payment_date,amount,payment_method,status
+1,1,2022-02-21,56.27,Auto-Debit,Completed
+2,1,2022-03-23,56.36,Auto-Debit,Completed
+3,1,2022-04-23,55.07,Auto-Debit,Completed
+4,1,2022-05-22,55.44,Auto-Debit,Completed
+5,1,2022-06-22,55.94,Auto-Debit,Completed
+6,1,2022-07-21,55.62,Auto-Debit,Completed
+7,1,2022-08-23,54.49,Auto-Debit,Completed
+8,1,2022-09-23,54.38,Auto-Debit,Completed
+9,1,2022-10-23,56.27,Auto-Debit,Completed
+10,1,2022-11-21,56.16,Auto-Debit,Completed
+11,1,2022-12-21,55.96,Auto-Debit,Failed
+12,1,2023-01-23,55.17,Auto-Debit,Completed
+13,1,2023-02-22,55.64,Auto-Debit,Completed
+14,1,2023-03-21,55.21,Auto-Debit,Completed
+15,1,2023-04-23,54.48,Auto-Debit,Completed
+16,1,2023-05-22,55.14,Auto-Debit,Completed
+17,1,2023-06-22,56.06,Auto-Debit,Completed
+18,1,2023-07-22,54.97,Auto-Debit,Completed
+19,1,2023-08-22,55.28,Auto-Debit,Completed
+20,1,2023-09-22,55.86,Auto-Debit,Completed
+21,1,2023-10-21,54.75,Auto-Debit,Completed
+22,1,2023-11-22,54.65,Auto-Debit,Completed
+23,1,2023-12-23,55.94,Auto-Debit,Completed
+24,1,2024-01-23,54.72,Auto-Debit,Completed
+25,1,2024-02-21,55.38,Auto-Debit,Completed
+26,1,2024-03-21,56.52,Auto-Debit,Completed
+27,1,2024-04-23,56.22,Auto-Debit,Completed
+28,1,2024-05-21,54.98,Auto-Debit,Completed
+29,1,2024-06-21,55.97,Auto-Debit,Completed
+30,1,2024-07-22,56.29,Auto-Debit,Completed
+31,1,2024-08-21,55.23,Auto-Debit,Completed
+32,1,2024-09-22,55.27,Auto-Debit,Completed
+33,1,2024-10-22,54.8,Auto-Debit,Completed
+34,1,2024-11-23,56.21,Auto-Debit,Completed
+35,1,2024-12-22,55.91,Auto-Debit,Completed
+36,1,2025-01-23,54.98,Auto-Debit,Completed
+37,1,2025-02-21,55.64,Auto-Debit,Completed
+38,1,2025-03-21,56.4,Auto-Debit,Completed
+39,1,2025-04-23,54.35,Auto-Debit,Completed
+40,1,2025-05-23,55.74,Auto-Debit,Completed
+41,1,2025-06-21,55.27,Auto-Debit,Failed
+42,1,2025-07-23,54.56,Auto-Debit,Completed
+43,1,2025-08-22,55.01,Auto-Debit,Completed
+44,1,2025-09-22,56.02,Auto-Debit,Completed
+45,1,2025-10-21,54.37,Auto-Debit,Completed
+46,1,2025-11-21,54.62,Auto-Debit,Completed
+47,1,2025-12-23,55.88,Auto-Debit,Completed
+48,1,2026-01-22,56.31,Auto-Debit,Completed
+49,1,2026-02-21,56.05,Auto-Debit,Completed
+50,1,2026-03-22,54.52,Auto-Debit,Completed
+51,1,2026-04-22,55.67,Auto-Debit,Completed
+52,1,2026-05-23,55.48,Auto-Debit,Completed
+53,1,2026-06-23,54.91,Auto-Debit,Completed
+54,2,2022-03-17,24.76,Auto-Debit,Completed
+55,2,2022-04-19,24.74,Auto-Debit,Failed
+56,2,2022-05-18,24.91,Auto-Debit,Completed
+57,2,2022-06-18,24.72,Auto-Debit,Completed
+58,2,2022-07-18,25.42,Auto-Debit,Completed
+59,2,2022-08-17,25.42,Auto-Debit,Completed
+60,2,2022-09-17,24.93,Auto-Debit,Completed
+61,2,2022-10-18,25.34,Auto-Debit,Completed
+62,2,2022-11-17,25.2,Auto-Debit,Completed
+63,2,2022-12-17,25.11,Auto-Debit,Completed
+64,2,2023-01-18,25.13,Auto-Debit,Completed
+65,2,2023-02-19,24.68,Auto-Debit,Failed
+66,2,2023-03-19,25.57,Auto-Debit,Completed
+67,2,2023-04-18,25.44,Auto-Debit,Completed
+68,2,2023-05-17,25.54,Auto-Debit,Completed
+69,2,2023-06-17,24.73,Auto-Debit,Completed
+70,2,2023-07-17,25.08,Auto-Debit,Completed
+71,2,2023-08-18,25.43,Auto-Debit,Completed
+72,2,2023-09-19,24.85,Auto-Debit,Completed
+73,2,2023-10-18,25.22,Auto-Debit,Completed
+74,2,2023-11-19,25.44,Auto-Debit,Completed
+75,2,2023-12-19,25.34,Auto-Debit,Completed
+76,2,2024-01-17,25.24,Auto-Debit,Completed
+77,2,2024-02-19,25.19,Auto-Debit,Completed
+78,2,2024-03-19,25.16,Auto-Debit,Completed
+79,2,2024-04-18,25.04,Auto-Debit,Completed
+80,2,2024-05-19,25.2,Auto-Debit,Completed
+81,2,2024-06-18,25.28,Auto-Debit,Failed
+82,2,2024-07-19,24.76,Auto-Debit,Completed
+83,2,2024-08-18,25.11,Auto-Debit,Completed
+84,2,2024-09-17,25.3,Auto-Debit,Completed
+85,2,2024-10-17,25.53,Auto-Debit,Completed
+86,2,2024-11-18,25.26,Auto-Debit,Completed
+87,2,2024-12-19,25.08,Auto-Debit,Completed
+88,2,2025-01-17,25.06,Auto-Debit,Completed
+89,2,2025-02-18,25.58,Auto-Debit,Completed
+90,2,2025-03-18,25.42,Auto-Debit,Completed
+91,2,2025-04-17,24.77,Auto-Debit,Completed
+92,2,2025-05-18,24.78,Auto-Debit,Completed
+93,2,2025-06-17,24.96,Auto-Debit,Completed
+94,2,2025-07-18,25.25,Auto-Debit,Completed
+95,2,2025-08-18,24.97,Auto-Debit,Completed
+96,2,2025-09-17,25.15,Auto-Debit,Completed
+97,2,2025-10-19,25.46,Auto-Debit,Completed
+98,2,2025-11-17,24.71,Auto-Debit,Completed
+99,2,2025-12-18,24.66,Auto-Debit,Completed
+100,2,2026-01-19,24.88,Auto-Debit,Completed
+101,2,2026-02-18,24.85,Auto-Debit,Completed
+102,2,2026-03-19,24.82,Auto-Debit,Completed
+103,2,2026-04-17,25.25,Auto-Debit,Completed
+104,2,2026-05-19,24.98,Auto-Debit,Completed
+105,2,2026-06-18,24.69,Auto-Debit,Completed
+106,2,2026-07-17,25.16,Auto-Debit,Completed
+107,3,2022-02-05,58.16,Auto-Debit,Completed
+108,3,2022-03-05,57.74,Auto-Debit,Completed
+109,3,2022-04-07,56.76,Auto-Debit,Completed
+110,3,2022-05-07,58.15,Auto-Debit,Completed
+111,3,2022-06-07,56.75,Auto-Debit,Completed
+112,3,2022-07-05,56.73,Auto-Debit,Completed
+113,3,2022-08-07,57.02,Auto-Debit,Completed
+114,3,2022-09-06,56.81,Auto-Debit,Completed
+115,3,2022-10-07,58.29,Auto-Debit,Completed
+116,3,2022-11-06,57.86,Auto-Debit,Completed
+117,3,2022-12-06,57.36,Auto-Debit,Completed
+118,3,2023-01-07,56.3,Auto-Debit,Completed
+119,3,2023-02-05,57.89,Auto-Debit,Completed
+120,3,2023-03-06,57.01,Auto-Debit,Completed
+121,3,2023-04-07,56.51,Auto-Debit,Completed
+122,3,2023-05-06,56.06,Auto-Debit,Completed
+123,3,2023-06-06,56.05,Auto-Debit,Completed
+124,3,2023-07-07,56.42,Auto-Debit,Completed
+125,3,2023-08-06,56.51,Auto-Debit,Completed
+126,3,2023-09-07,57.31,Auto-Debit,Completed
+127,3,2023-10-07,57.74,Auto-Debit,Completed
+128,3,2023-11-06,56.88,Auto-Debit,Completed
+129,3,2023-12-07,58.24,Auto-Debit,Completed
+130,3,2024-01-06,56.68,Auto-Debit,Completed
+131,3,2024-02-07,57.11,Auto-Debit,Completed
+132,3,2024-03-05,56.4,Auto-Debit,Completed
+133,3,2024-04-07,58.25,Auto-Debit,Completed
+134,3,2024-05-07,57.68,Auto-Debit,Completed
+135,3,2024-06-06,57.28,Auto-Debit,Completed
+136,3,2024-07-06,57.63,Auto-Debit,Completed
+137,3,2024-08-06,57.4,Auto-Debit,Completed
+138,3,2024-09-05,57.36,Auto-Debit,Completed
+139,3,2024-10-05,56.36,Auto-Debit,Completed
+140,3,2024-11-06,56.5,Auto-Debit,Completed
+141,3,2024-12-07,57.6,Auto-Debit,Completed
+142,3,2025-01-07,56.98,Auto-Debit,Completed
+143,3,2025-02-06,57.79,Auto-Debit,Completed
+144,3,2025-03-07,56.51,Auto-Debit,Completed
+145,3,2025-04-07,58.05,Auto-Debit,Completed
+146,3,2025-05-05,56.78,Auto-Debit,Completed
+147,3,2025-06-07,56.65,Auto-Debit,Completed
+148,3,2025-07-06,58.08,Auto-Debit,Completed
+149,3,2025-08-06,56.17,Auto-Debit,Completed
+150,3,2025-09-06,57.07,Auto-Debit,Completed
+151,3,2025-10-06,57.14,Auto-Debit,Completed
+152,3,2025-11-06,57.68,Auto-Debit,Completed
+153,3,2025-12-05,58.19,Auto-Debit,Completed
+154,3,2026-01-07,57.21,Auto-Debit,Completed
+155,3,2026-02-07,56.93,Auto-Debit,Completed
+156,3,2026-03-05,56.08,Auto-Debit,Completed
+157,3,2026-04-05,56.9,Auto-Debit,Completed
+158,3,2026-05-07,58.3,Auto-Debit,Completed
+159,3,2026-06-05,57.57,Auto-Debit,Completed
+160,3,2026-07-06,56.87,Auto-Debit,Completed
+161,4,2022-04-04,73.18,Credit Card,Completed
+162,4,2022-05-02,73.77,Credit Card,Completed
+163,4,2022-06-03,73.96,Credit Card,Completed
+164,4,2022-07-02,74.53,Credit Card,Completed
+165,4,2022-08-02,72.88,Credit Card,Completed
+166,4,2022-09-03,72.79,Credit Card,Completed
+167,4,2022-10-04,74.9,Credit Card,Completed
+168,4,2022-11-03,75.5,Credit Card,Completed
+169,4,2022-12-04,74.27,Credit Card,Completed
+170,4,2023-01-04,75.21,Credit Card,Completed
+171,4,2023-02-02,74.3,Credit Card,Completed
+172,4,2023-03-02,75.65,Credit Card,Completed
+173,4,2023-04-03,75.42,Credit Card,Completed
+174,4,2023-05-04,74.13,Credit Card,Completed
+175,4,2023-06-04,74.16,Credit Card,Completed
+176,4,2023-07-03,74.52,Credit Card,Completed
+177,4,2023-08-03,73.35,Credit Card,Completed
+178,4,2023-09-04,72.91,Credit Card,Completed
+179,4,2023-10-04,73.92,Credit Card,Completed
+180,4,2023-11-02,74.1,Credit Card,Completed
+181,4,2023-12-02,75.66,Credit Card,Completed
+182,4,2024-01-03,73.46,Credit Card,Completed
+183,4,2024-02-02,73.66,Credit Card,Completed
+184,4,2024-03-03,73.16,Credit Card,Completed
+185,4,2024-04-03,75.31,Credit Card,Completed
+186,4,2024-05-03,75,Credit Card,Completed
+187,4,2024-06-02,74.34,Credit Card,Completed
+188,4,2024-07-04,72.73,Credit Card,Completed
+189,4,2024-08-03,73.67,Credit Card,Completed
+190,4,2024-09-04,73.64,Credit Card,Completed
+191,4,2024-10-03,75.11,Credit Card,Completed
+192,4,2024-11-03,73.43,Credit Card,Completed
+193,4,2024-12-03,74.21,Credit Card,Completed
+194,4,2025-01-04,74.85,Credit Card,Completed
+195,4,2025-02-04,74.47,Credit Card,Completed
+196,4,2025-03-04,74.75,Credit Card,Completed
+197,4,2025-04-03,74.78,Credit Card,Completed
+198,4,2025-05-03,73.45,Credit Card,Completed
+199,4,2025-06-03,72.74,Credit Card,Completed
+200,4,2025-07-04,73.32,Credit Card,Completed
+201,4,2025-08-04,75.12,Credit Card,Completed
+202,4,2025-09-04,75.5,Credit Card,Completed
+203,4,2025-10-03,74.39,Credit Card,Completed
+204,4,2025-11-03,72.98,Credit Card,Completed
+205,4,2025-12-04,73.39,Credit Card,Completed
+206,4,2026-01-04,75.45,Credit Card,Completed
+207,4,2026-02-04,73.55,Credit Card,Completed
+208,4,2026-03-03,75.39,Credit Card,Completed
+209,4,2026-04-04,72.9,Credit Card,Completed
+210,4,2026-05-02,75,Credit Card,Completed
+211,4,2026-06-04,75.41,Credit Card,Completed
+212,4,2026-07-04,73.5,Credit Card,Completed
+213,5,2022-03-27,26.52,Auto-Debit,Completed
+214,5,2022-04-28,26.8,Auto-Debit,Completed
+215,5,2022-05-27,26.53,Auto-Debit,Completed
+216,5,2022-06-27,26.87,Auto-Debit,Completed
+217,5,2022-07-27,26.69,Auto-Debit,Completed
+218,5,2022-08-27,26.66,Auto-Debit,Failed
+219,5,2022-09-28,26.54,Auto-Debit,Completed
+220,5,2022-10-27,26.93,Auto-Debit,Completed
+221,5,2022-11-27,26.56,Auto-Debit,Completed
+222,5,2022-12-29,26.34,Auto-Debit,Completed
+223,5,2023-01-27,26.6,Auto-Debit,Completed
+224,5,2023-02-27,26.23,Auto-Debit,Completed
+225,5,2023-03-29,26.93,Auto-Debit,Completed
+226,5,2023-04-27,27.04,Auto-Debit,Completed
+227,5,2023-05-29,27.08,Auto-Debit,Completed
+228,5,2023-06-28,26.24,Auto-Debit,Completed
+229,5,2023-07-29,27.18,Auto-Debit,Completed
+230,5,2023-08-29,26.9,Auto-Debit,Completed
+231,5,2023-09-28,26.29,Auto-Debit,Completed
+232,5,2023-10-28,27.05,Auto-Debit,Completed
+233,5,2023-11-29,26.96,Auto-Debit,Completed
+234,5,2023-12-28,27.22,Auto-Debit,Completed
+235,5,2024-01-28,26.65,Auto-Debit,Completed
+236,6,2022-04-12,48.81,Check,Completed
+237,6,2022-05-12,48.29,Check,Completed
+238,6,2022-06-12,48.09,Check,Failed
+239,6,2022-07-11,49.44,Check,Completed
+240,6,2022-08-13,49.82,Check,Completed
+241,6,2022-09-13,48.6,Check,Completed
+242,6,2022-10-11,48.34,Check,Completed
+243,6,2022-11-13,48.16,Check,Completed
+244,6,2022-12-13,49.47,Check,Completed
+245,6,2023-01-11,47.92,Check,Completed
+246,6,2023-02-12,48.75,Check,Completed
+247,6,2023-03-13,49.83,Check,Completed
+248,6,2023-04-12,49.44,Check,Failed
+249,6,2023-05-12,48.04,Check,Completed
+250,6,2023-06-11,49.13,Check,Completed
+251,6,2023-07-12,48.77,Check,Completed
+252,6,2023-08-11,49.17,Check,Completed
+253,6,2023-09-13,49.7,Check,Completed
+254,6,2023-10-13,49.26,Check,Completed
+255,6,2023-11-11,48.67,Check,Completed
+256,6,2023-12-11,49.64,Check,Completed
+257,6,2024-01-11,48.73,Check,Completed
+258,6,2024-02-12,49.65,Check,Completed
+259,6,2024-03-12,48.07,Check,Completed
+260,6,2024-04-13,48.07,Check,Completed
+261,6,2024-05-13,49.36,Check,Completed
+262,6,2024-06-11,49.71,Check,Completed
+263,6,2024-07-12,48.18,Check,Completed
+264,6,2024-08-11,49.2,Check,Completed
+265,6,2024-09-12,48.33,Check,Completed
+266,6,2024-10-12,48.92,Check,Completed
+267,6,2024-11-12,48.75,Check,Completed
+268,6,2024-12-12,49.47,Check,Completed
+269,6,2025-01-11,48.67,Check,Completed
+270,6,2025-02-11,48.49,Check,Completed
+271,6,2025-03-12,48,Check,Completed
+272,6,2025-04-12,49.14,Check,Completed
+273,6,2025-05-13,48.59,Check,Completed
+274,6,2025-06-13,48.06,Check,Completed
+275,6,2025-07-13,49.66,Check,Completed
+276,6,2025-08-13,49.28,Check,Completed
+277,6,2025-09-11,48.49,Check,Completed
+278,6,2025-10-13,48.17,Check,Completed
+279,6,2025-11-13,49.87,Check,Completed
+280,6,2025-12-12,48.79,Check,Completed
+281,6,2026-01-13,49.81,Check,Completed
+282,6,2026-02-12,47.98,Check,Completed
+283,6,2026-03-13,48.32,Check,Completed
+284,6,2026-04-11,49.48,Check,Completed
+285,6,2026-05-13,49.25,Check,Completed
+286,6,2026-06-12,49.43,Check,Completed
+287,6,2026-07-12,48.39,Check,Completed
+288,7,2022-05-02,103.23,Auto-Debit,Completed
+289,7,2022-06-04,103.7,Auto-Debit,Completed
+290,7,2022-07-04,104.27,Auto-Debit,Completed
+291,7,2022-08-04,104.66,Auto-Debit,Completed
+292,7,2022-09-03,106.86,Auto-Debit,Completed
+293,7,2022-10-04,103.3,Auto-Debit,Completed
+294,7,2022-11-03,104.68,Auto-Debit,Completed
+295,7,2022-12-02,106.98,Auto-Debit,Completed
+296,7,2023-01-04,106.64,Auto-Debit,Completed
+297,7,2023-02-04,106.39,Auto-Debit,Completed
+298,7,2023-03-02,106.09,Auto-Debit,Completed
+299,7,2023-04-03,105.15,Auto-Debit,Completed
+300,7,2023-05-04,105.13,Auto-Debit,Completed
+301,7,2023-06-03,104.55,Auto-Debit,Completed
+302,7,2023-07-02,104.71,Auto-Debit,Completed
+303,7,2023-08-03,103.32,Auto-Debit,Completed
+304,7,2023-09-04,105.56,Auto-Debit,Completed
+305,7,2023-10-02,104.93,Auto-Debit,Completed
+306,7,2023-11-04,103.66,Auto-Debit,Completed
+307,7,2023-12-04,106.58,Auto-Debit,Completed
+308,7,2024-01-04,103.06,Auto-Debit,Completed
+309,7,2024-02-03,106.34,Auto-Debit,Completed
+310,7,2024-03-02,106.33,Auto-Debit,Completed
+311,7,2024-04-04,105.53,Auto-Debit,Completed
+312,7,2024-05-04,103.83,Auto-Debit,Completed
+313,7,2024-06-04,104.24,Auto-Debit,Completed
+314,7,2024-07-04,104.75,Auto-Debit,Completed
+315,7,2024-08-02,106.9,Auto-Debit,Completed
+316,7,2024-09-02,105.11,Auto-Debit,Completed
+317,7,2024-10-03,104.92,Auto-Debit,Completed
+318,7,2024-11-02,105.99,Auto-Debit,Completed
+319,7,2024-12-04,104.53,Auto-Debit,Completed
+320,7,2025-01-04,106.77,Auto-Debit,Completed
+321,7,2025-02-03,103.83,Auto-Debit,Completed
+322,7,2025-03-04,106,Auto-Debit,Completed
+323,7,2025-04-02,102.99,Auto-Debit,Completed
+324,7,2025-05-02,104.5,Auto-Debit,Completed
+325,7,2025-06-02,104.65,Auto-Debit,Completed
+326,7,2025-07-03,106.66,Auto-Debit,Completed
+327,7,2025-08-02,105.62,Auto-Debit,Completed
+328,7,2025-09-02,104.74,Auto-Debit,Completed
+329,7,2025-10-04,104.65,Auto-Debit,Completed
+330,7,2025-11-04,105.27,Auto-Debit,Completed
+331,7,2025-12-04,104.64,Auto-Debit,Completed
+332,7,2026-01-02,105.14,Auto-Debit,Completed
+333,7,2026-02-04,106.07,Auto-Debit,Completed
+334,7,2026-03-04,105.83,Auto-Debit,Completed
+335,7,2026-04-03,103.73,Auto-Debit,Completed
+336,7,2026-05-04,104.63,Auto-Debit,Failed
+337,7,2026-06-03,104.54,Auto-Debit,Completed
+338,7,2026-07-02,104.99,Auto-Debit,Completed
+339,8,2022-04-20,63.18,Auto-Debit,Completed
+340,8,2022-05-21,62.87,Auto-Debit,Completed
+341,8,2022-06-21,63.04,Auto-Debit,Completed
+342,8,2022-07-21,61.19,Auto-Debit,Completed
+343,8,2022-08-21,62.32,Auto-Debit,Completed
+344,8,2022-09-20,61,Auto-Debit,Completed
+345,8,2022-10-20,62.79,Auto-Debit,Completed
+346,8,2022-11-19,62.43,Auto-Debit,Completed
+347,8,2022-12-20,61.77,Auto-Debit,Completed
+348,8,2023-01-20,61.36,Auto-Debit,Completed
+349,8,2023-02-21,61.43,Auto-Debit,Completed
+350,8,2023-03-19,62.81,Auto-Debit,Completed
+351,8,2023-04-19,61.42,Auto-Debit,Completed
+352,8,2023-05-19,63.15,Auto-Debit,Completed
+353,8,2023-06-20,61.16,Auto-Debit,Completed
+354,8,2023-07-20,62.42,Auto-Debit,Completed
+355,8,2023-08-19,61.11,Auto-Debit,Completed
+356,8,2023-09-19,62.87,Auto-Debit,Completed
+357,8,2023-10-19,61.11,Auto-Debit,Completed
+358,8,2023-11-20,62.05,Auto-Debit,Completed
+359,8,2023-12-19,62.14,Auto-Debit,Completed
+360,8,2024-01-19,62.71,Auto-Debit,Completed
+361,8,2024-02-21,61.04,Auto-Debit,Completed
+362,8,2024-03-19,62.69,Auto-Debit,Completed
+363,8,2024-04-20,63.08,Auto-Debit,Completed
+364,8,2024-05-19,61.35,Auto-Debit,Completed
+365,8,2024-06-21,62.07,Auto-Debit,Completed
+366,8,2024-07-21,62.24,Auto-Debit,Completed
+367,8,2024-08-19,62.4,Auto-Debit,Completed
+368,8,2024-09-20,61.61,Auto-Debit,Completed
+369,8,2024-10-21,61.61,Auto-Debit,Completed
+370,8,2024-11-21,62.34,Auto-Debit,Completed
+371,8,2024-12-21,61.34,Auto-Debit,Completed
+372,8,2025-01-20,63.32,Auto-Debit,Completed
+373,8,2025-02-19,61.49,Auto-Debit,Completed
+374,8,2025-03-21,62.47,Auto-Debit,Completed
+375,8,2025-04-19,62.96,Auto-Debit,Completed
+376,8,2025-05-20,61,Auto-Debit,Completed
+377,8,2025-06-19,61.41,Auto-Debit,Completed
+378,8,2025-07-19,62.8,Auto-Debit,Completed
+379,8,2025-08-21,62.76,Auto-Debit,Completed
+380,8,2025-09-21,61.71,Auto-Debit,Completed
+381,8,2025-10-20,62.29,Auto-Debit,Completed
+382,8,2025-11-19,61.32,Auto-Debit,Completed
+383,8,2025-12-19,62.18,Auto-Debit,Completed
+384,8,2026-01-20,61.53,Auto-Debit,Completed
+385,8,2026-02-21,61.15,Auto-Debit,Completed
+386,8,2026-03-20,63.06,Auto-Debit,Completed
+387,8,2026-04-20,61.88,Auto-Debit,Completed
+388,8,2026-05-20,62.82,Auto-Debit,Completed
+389,8,2026-06-19,63.21,Auto-Debit,Completed
+390,8,2026-07-20,61.12,Auto-Debit,Completed
+391,9,2022-06-15,70.44,Auto-Debit,Completed
+392,9,2022-07-13,72.15,Auto-Debit,Completed
+393,9,2022-08-13,70.68,Auto-Debit,Failed
+394,9,2022-09-13,70.78,Auto-Debit,Completed
+395,9,2022-10-15,71.04,Auto-Debit,Completed
+396,9,2022-11-13,72.23,Auto-Debit,Completed
+397,9,2022-12-13,71.74,Auto-Debit,Completed
+398,9,2023-01-14,70.47,Auto-Debit,Completed
+399,9,2023-02-14,70.29,Auto-Debit,Completed
+400,9,2023-03-14,72.71,Auto-Debit,Completed
+401,9,2023-04-15,71.78,Auto-Debit,Completed
+402,9,2023-05-13,73.04,Auto-Debit,Completed
+403,9,2023-06-14,71.29,Auto-Debit,Completed
+404,9,2023-07-14,72.7,Auto-Debit,Completed
+405,9,2023-08-13,70.94,Auto-Debit,Completed
+406,9,2023-09-15,71.45,Auto-Debit,Completed
+407,9,2023-10-13,71.37,Auto-Debit,Completed
+408,9,2023-11-14,70.24,Auto-Debit,Completed
+409,9,2023-12-15,72.94,Auto-Debit,Completed
+410,9,2024-01-13,71.27,Auto-Debit,Completed
+411,10,2022-06-27,15.09,Auto-Debit,Completed
+412,10,2022-07-28,15.25,Auto-Debit,Completed
+413,10,2022-08-27,15.01,Auto-Debit,Completed
+414,10,2022-09-27,15.04,Auto-Debit,Completed
+415,10,2022-10-29,15.08,Auto-Debit,Completed
+416,10,2022-11-27,15.15,Auto-Debit,Completed
+417,10,2022-12-29,15.27,Auto-Debit,Completed
+418,10,2023-01-29,14.75,Auto-Debit,Completed
+419,10,2023-02-28,14.84,Auto-Debit,Completed
+420,10,2023-03-27,14.78,Auto-Debit,Completed
+421,10,2023-04-29,14.83,Auto-Debit,Completed
+422,10,2023-05-29,15.18,Auto-Debit,Failed
+423,10,2023-06-29,14.75,Auto-Debit,Completed
+424,10,2023-07-27,14.83,Auto-Debit,Completed
+425,10,2023-08-28,15.29,Auto-Debit,Completed
+426,10,2023-09-29,15.08,Auto-Debit,Completed
+427,10,2023-10-29,14.89,Auto-Debit,Completed
+428,10,2023-11-28,15.16,Auto-Debit,Completed
+429,10,2023-12-29,15.21,Auto-Debit,Completed
+430,10,2024-01-28,15.21,Auto-Debit,Completed
+431,10,2024-02-29,15.21,Auto-Debit,Completed
+432,10,2024-03-28,15.29,Auto-Debit,Completed
+433,10,2024-04-28,15.24,Auto-Debit,Completed
+434,10,2024-05-29,14.92,Auto-Debit,Completed
+435,10,2024-06-28,15.23,Auto-Debit,Completed
+436,10,2024-07-28,14.86,Auto-Debit,Completed
+437,10,2024-08-28,15.08,Auto-Debit,Completed
+438,10,2024-09-28,15.04,Auto-Debit,Completed
+439,10,2024-10-27,15.03,Auto-Debit,Completed
+440,10,2024-11-27,15.04,Auto-Debit,Completed
+441,10,2024-12-27,14.97,Auto-Debit,Completed
+442,10,2025-01-27,14.97,Auto-Debit,Failed
+443,11,2022-07-03,39.32,Auto-Debit,Completed
+444,11,2022-08-02,38.98,Auto-Debit,Completed
+445,11,2022-09-02,39.67,Auto-Debit,Completed
+446,11,2022-10-03,39.83,Auto-Debit,Completed
+447,11,2022-11-04,38.88,Auto-Debit,Completed
+448,11,2022-12-02,38.35,Auto-Debit,Completed
+449,11,2023-01-03,39.12,Auto-Debit,Completed
+450,11,2023-02-04,39.18,Auto-Debit,Completed
+451,11,2023-03-02,38.93,Auto-Debit,Completed
+452,11,2023-04-04,38.84,Auto-Debit,Completed
+453,11,2023-05-03,39.54,Auto-Debit,Completed
+454,11,2023-06-02,39.14,Auto-Debit,Completed
+455,11,2023-07-02,38.37,Auto-Debit,Completed
+456,11,2023-08-04,39.04,Auto-Debit,Completed
+457,11,2023-09-03,38.91,Auto-Debit,Completed
+458,11,2023-10-04,38.34,Auto-Debit,Completed
+459,11,2023-11-03,39.35,Auto-Debit,Completed
+460,11,2023-12-04,38.5,Auto-Debit,Completed
+461,11,2024-01-03,38.86,Auto-Debit,Completed
+462,11,2024-02-02,39.03,Auto-Debit,Completed
+463,11,2024-03-02,38.36,Auto-Debit,Failed
+464,11,2024-04-03,38.76,Auto-Debit,Completed
+465,11,2024-05-02,39.77,Auto-Debit,Completed
+466,11,2024-06-02,38.51,Auto-Debit,Completed
+467,11,2024-07-02,39.66,Auto-Debit,Completed
+468,11,2024-08-02,38.93,Auto-Debit,Completed
+469,11,2024-09-04,38.85,Auto-Debit,Completed
+470,11,2024-10-04,38.56,Auto-Debit,Completed
+471,11,2024-11-03,38.79,Auto-Debit,Completed
+472,11,2024-12-04,38.92,Auto-Debit,Completed
+473,11,2025-01-03,39.65,Auto-Debit,Completed
+474,11,2025-02-03,39.48,Auto-Debit,Completed
+475,11,2025-03-02,38.37,Auto-Debit,Completed
+476,11,2025-04-04,38.68,Auto-Debit,Completed
+477,11,2025-05-02,39.06,Auto-Debit,Completed
+478,11,2025-06-03,38.82,Auto-Debit,Completed
+479,11,2025-07-04,39.84,Auto-Debit,Completed
+480,11,2025-08-03,39.56,Auto-Debit,Completed
+481,11,2025-09-02,38.81,Auto-Debit,Completed
+482,11,2025-10-03,38.81,Auto-Debit,Completed
+483,11,2025-11-03,39.62,Auto-Debit,Completed
+484,11,2025-12-04,39.19,Auto-Debit,Completed
+485,11,2026-01-02,39.81,Auto-Debit,Completed
+486,11,2026-02-04,39.41,Auto-Debit,Completed
+487,11,2026-03-02,38.7,Auto-Debit,Completed
+488,11,2026-04-02,39.85,Auto-Debit,Completed
+489,11,2026-05-04,38.33,Auto-Debit,Completed
+490,11,2026-06-04,38.82,Auto-Debit,Completed
+491,11,2026-07-02,38.91,Auto-Debit,Completed
+492,12,2022-08-05,19.46,Bank Transfer,Completed
+493,12,2022-09-03,19.61,Bank Transfer,Completed
+494,12,2022-10-05,19.62,Bank Transfer,Completed
+495,12,2022-11-03,19.85,Bank Transfer,Completed
+496,12,2022-12-04,20.08,Bank Transfer,Completed
+497,12,2023-01-03,19.37,Bank Transfer,Completed
+498,12,2023-02-03,19.84,Bank Transfer,Completed
+499,12,2023-03-04,19.68,Bank Transfer,Completed
+500,12,2023-04-03,19.52,Bank Transfer,Completed
+501,12,2023-05-05,19.83,Bank Transfer,Completed
+502,12,2023-06-05,19.58,Bank Transfer,Completed
+503,12,2023-07-03,19.52,Bank Transfer,Completed
+504,12,2023-08-04,20.02,Bank Transfer,Completed
+505,12,2023-09-04,19.55,Bank Transfer,Completed
+506,12,2023-10-04,19.97,Bank Transfer,Completed
+507,12,2023-11-05,19.85,Bank Transfer,Completed
+508,12,2023-12-04,19.7,Bank Transfer,Completed
+509,12,2024-01-03,19.49,Bank Transfer,Completed
+510,12,2024-02-03,19.33,Bank Transfer,Completed
+511,12,2024-03-05,19.38,Bank Transfer,Completed
+512,12,2024-04-04,19.65,Bank Transfer,Completed
+513,12,2024-05-05,19.77,Bank Transfer,Completed
+514,12,2024-06-03,19.31,Bank Transfer,Completed
+515,12,2024-07-05,19.97,Bank Transfer,Completed
+516,12,2024-08-05,19.97,Bank Transfer,Completed
+517,12,2024-09-03,19.83,Bank Transfer,Completed
+518,12,2024-10-04,19.37,Bank Transfer,Completed
+519,12,2024-11-05,19.82,Bank Transfer,Completed
+520,12,2024-12-04,19.81,Bank Transfer,Completed
+521,12,2025-01-04,19.4,Bank Transfer,Failed
+522,12,2025-02-04,19.87,Bank Transfer,Completed
+523,12,2025-03-04,19.6,Bank Transfer,Completed
+524,12,2025-04-05,20.08,Bank Transfer,Completed
+525,12,2025-05-05,19.44,Bank Transfer,Completed
+526,12,2025-06-03,19.74,Bank Transfer,Completed
+527,12,2025-07-04,19.62,Bank Transfer,Completed
+528,12,2025-08-04,19.34,Bank Transfer,Completed
+529,12,2025-09-03,19.32,Bank Transfer,Completed
+530,12,2025-10-03,19.53,Bank Transfer,Completed
+531,12,2025-11-05,19.71,Bank Transfer,Completed
+532,12,2025-12-05,19.35,Bank Transfer,Completed
+533,12,2026-01-05,19.78,Bank Transfer,Completed
+534,12,2026-02-04,19.92,Bank Transfer,Completed
+535,12,2026-03-03,19.51,Bank Transfer,Completed
+536,12,2026-04-05,19.89,Bank Transfer,Completed
+537,12,2026-05-05,19.85,Bank Transfer,Failed
+538,12,2026-06-04,19.52,Bank Transfer,Completed
+539,12,2026-07-03,19.65,Bank Transfer,Completed
+540,13,2022-08-17,46.45,Auto-Debit,Completed
+541,13,2022-09-16,46.24,Auto-Debit,Completed
+542,13,2022-10-17,45.46,Auto-Debit,Failed
+543,13,2022-11-17,46.16,Auto-Debit,Completed
+544,13,2022-12-18,46.9,Auto-Debit,Completed
+545,13,2023-01-18,46.55,Auto-Debit,Completed
+546,13,2023-02-16,47.27,Auto-Debit,Completed
+547,13,2023-03-18,46.33,Auto-Debit,Completed
+548,13,2023-04-16,46.18,Auto-Debit,Completed
+549,13,2023-05-17,45.77,Auto-Debit,Completed
+550,13,2023-06-17,47.01,Auto-Debit,Completed
+551,13,2023-07-17,47,Auto-Debit,Completed
+552,13,2023-08-18,45.53,Auto-Debit,Completed
+553,13,2023-09-16,45.74,Auto-Debit,Completed
+554,13,2023-10-17,46.59,Auto-Debit,Completed
+555,13,2023-11-18,46.12,Auto-Debit,Completed
+556,13,2023-12-16,46.12,Auto-Debit,Completed
+557,13,2024-01-17,46.35,Auto-Debit,Completed
+558,13,2024-02-16,45.92,Auto-Debit,Completed
+559,13,2024-03-17,45.58,Auto-Debit,Completed
+560,13,2024-04-18,45.88,Auto-Debit,Completed
+561,13,2024-05-16,46.65,Auto-Debit,Completed
+562,13,2024-06-16,46.5,Auto-Debit,Completed
+563,13,2024-07-18,46.45,Auto-Debit,Completed
+564,13,2024-08-18,46.4,Auto-Debit,Completed
+565,13,2024-09-17,45.8,Auto-Debit,Completed
+566,13,2024-10-17,46.6,Auto-Debit,Completed
+567,13,2024-11-16,47.2,Auto-Debit,Completed
+568,13,2024-12-16,47.29,Auto-Debit,Completed
+569,13,2025-01-16,46.73,Auto-Debit,Completed
+570,13,2025-02-16,46.37,Auto-Debit,Completed
+571,13,2025-03-18,46.27,Auto-Debit,Completed
+572,13,2025-04-16,46.8,Auto-Debit,Completed
+573,13,2025-05-16,47.14,Auto-Debit,Completed
+574,13,2025-06-18,46.31,Auto-Debit,Completed
+575,13,2025-07-18,47.02,Auto-Debit,Completed
+576,13,2025-08-18,46.29,Auto-Debit,Completed
+577,13,2025-09-17,45.59,Auto-Debit,Completed
+578,13,2025-10-16,46.75,Auto-Debit,Completed
+579,13,2025-11-16,46.51,Auto-Debit,Completed
+580,13,2025-12-18,47.24,Auto-Debit,Completed
+581,13,2026-01-16,46.47,Auto-Debit,Failed
+582,13,2026-02-18,46.02,Auto-Debit,Completed
+583,13,2026-03-17,46,Auto-Debit,Completed
+584,13,2026-04-18,45.54,Auto-Debit,Completed
+585,13,2026-05-16,46,Auto-Debit,Completed
+586,13,2026-06-16,46.58,Auto-Debit,Completed
+587,13,2026-07-16,47.06,Auto-Debit,Completed
+588,14,2022-08-26,94.58,Credit Card,Completed
+589,14,2022-09-26,93.67,Credit Card,Completed
+590,14,2022-10-26,92,Credit Card,Failed
+591,14,2022-11-26,94.49,Credit Card,Completed
+592,14,2022-12-28,93.85,Credit Card,Completed
+593,14,2023-01-28,91.97,Credit Card,Completed
+594,14,2023-02-28,93.33,Credit Card,Completed
+595,14,2023-03-27,91.84,Credit Card,Completed
+596,14,2023-04-27,93.48,Credit Card,Completed
+597,14,2023-05-26,92.63,Credit Card,Completed
+598,14,2023-06-26,92.47,Credit Card,Completed
+599,14,2023-07-28,93.82,Credit Card,Completed
+600,14,2023-08-27,94.31,Credit Card,Completed
+601,14,2023-09-26,94.06,Credit Card,Completed
+602,14,2023-10-26,94.01,Credit Card,Completed
+603,14,2023-11-27,91.38,Credit Card,Completed
+604,14,2023-12-26,92.17,Credit Card,Completed
+605,14,2024-01-26,92.28,Credit Card,Completed
+606,14,2024-02-28,92.93,Credit Card,Completed
+607,14,2024-03-27,92.77,Credit Card,Completed
+608,14,2024-04-27,92.73,Credit Card,Completed
+609,14,2024-05-28,91.69,Credit Card,Completed
+610,14,2024-06-26,91.57,Credit Card,Completed
+611,14,2024-07-27,94.55,Credit Card,Completed
+612,14,2024-08-26,91.83,Credit Card,Completed
+613,14,2024-09-27,92.4,Credit Card,Completed
+614,14,2024-10-28,92.73,Credit Card,Completed
+615,14,2024-11-28,91.98,Credit Card,Completed
+616,14,2024-12-26,92.83,Credit Card,Completed
+617,14,2025-01-28,93.83,Credit Card,Completed
+618,14,2025-02-28,91.54,Credit Card,Completed
+619,14,2025-03-26,94.15,Credit Card,Completed
+620,14,2025-04-26,94.46,Credit Card,Completed
+621,14,2025-05-27,92.68,Credit Card,Completed
+622,14,2025-06-26,92.55,Credit Card,Completed
+623,14,2025-07-26,92.8,Credit Card,Completed
+624,14,2025-08-28,93.96,Credit Card,Completed
+625,14,2025-09-26,94,Credit Card,Completed
+626,14,2025-10-26,94.42,Credit Card,Completed
+627,14,2025-11-28,92.49,Credit Card,Completed
+628,14,2025-12-26,93.41,Credit Card,Completed
+629,14,2026-01-26,91.95,Credit Card,Completed
+630,14,2026-02-27,93.17,Credit Card,Completed
+631,14,2026-03-26,93.71,Credit Card,Completed
+632,14,2026-04-26,93.51,Credit Card,Completed
+633,14,2026-05-28,91.36,Credit Card,Completed
+634,14,2026-06-27,94.66,Credit Card,Completed
+635,15,2022-07-30,50.84,Auto-Debit,Completed
+636,15,2022-08-31,51.19,Auto-Debit,Completed
+637,15,2022-09-30,50.91,Auto-Debit,Completed
+638,15,2022-10-31,50.65,Auto-Debit,Completed
+639,15,2022-11-29,51.12,Auto-Debit,Completed
+640,15,2022-12-29,50.69,Auto-Debit,Completed
+641,15,2023-01-31,49.65,Auto-Debit,Completed
+642,15,2023-03-02,51.4,Auto-Debit,Completed
+643,15,2023-03-29,50.69,Auto-Debit,Completed
+644,15,2023-05-01,50.92,Auto-Debit,Completed
+645,15,2023-05-31,49.9,Auto-Debit,Completed
+646,15,2023-06-30,50.97,Auto-Debit,Completed
+647,15,2023-07-31,49.99,Auto-Debit,Completed
+648,15,2023-08-30,51.17,Auto-Debit,Completed
+649,15,2023-09-30,49.63,Auto-Debit,Completed
+650,15,2023-10-29,51.39,Auto-Debit,Completed
+651,15,2023-11-30,49.99,Auto-Debit,Completed
+652,15,2023-12-29,50.9,Auto-Debit,Completed
+653,15,2024-01-31,49.92,Auto-Debit,Completed
+654,15,2024-02-29,49.47,Auto-Debit,Failed
+655,15,2024-03-29,51.07,Auto-Debit,Completed
+656,15,2024-05-01,50.55,Auto-Debit,Completed
+657,15,2024-05-31,50.03,Auto-Debit,Completed
+658,15,2024-06-29,50.56,Auto-Debit,Completed
+659,15,2024-07-31,50.38,Auto-Debit,Completed
+660,15,2024-08-31,51.01,Auto-Debit,Completed
+661,15,2024-10-01,49.81,Auto-Debit,Completed
+662,15,2024-10-30,49.51,Auto-Debit,Completed
+663,15,2024-11-29,51.35,Auto-Debit,Completed
+664,15,2024-12-29,51.1,Auto-Debit,Completed
+665,15,2025-01-29,49.91,Auto-Debit,Completed
+666,15,2025-03-03,50.91,Auto-Debit,Completed
+667,15,2025-03-30,49.72,Auto-Debit,Completed
+668,15,2025-04-30,51.01,Auto-Debit,Completed
+669,15,2025-05-31,50.98,Auto-Debit,Completed
+670,15,2025-07-01,51.4,Auto-Debit,Failed
+671,15,2025-07-29,50.49,Auto-Debit,Completed
+672,15,2025-08-30,51.32,Auto-Debit,Completed
+673,15,2025-09-29,51.27,Auto-Debit,Completed
+674,15,2025-10-31,51.31,Auto-Debit,Completed
+675,15,2025-11-29,51.11,Auto-Debit,Completed
+676,15,2025-12-29,50.01,Auto-Debit,Completed
+677,15,2026-01-29,49.47,Auto-Debit,Completed
+678,15,2026-03-01,50.02,Auto-Debit,Completed
+679,15,2026-03-29,50.45,Auto-Debit,Completed
+680,15,2026-04-30,50.06,Auto-Debit,Completed
+681,15,2026-05-31,50.48,Auto-Debit,Completed
+682,15,2026-06-29,49.87,Auto-Debit,Completed
+683,16,2022-09-09,14.93,Auto-Debit,Completed
+684,16,2022-10-10,15.07,Auto-Debit,Completed
+685,16,2022-11-09,14.79,Auto-Debit,Completed
+686,16,2022-12-11,15.09,Auto-Debit,Completed
+687,16,2023-01-09,14.84,Auto-Debit,Completed
+688,16,2023-02-10,15.15,Auto-Debit,Completed
+689,16,2023-03-09,15.12,Auto-Debit,Completed
+690,16,2023-04-09,15.05,Auto-Debit,Completed
+691,16,2023-05-11,15.22,Auto-Debit,Completed
+692,16,2023-06-09,15.07,Auto-Debit,Completed
+693,16,2023-07-11,15.11,Auto-Debit,Completed
+694,16,2023-08-10,14.96,Auto-Debit,Completed
+695,16,2023-09-09,14.96,Auto-Debit,Completed
+696,16,2023-10-10,15.15,Auto-Debit,Completed
+697,16,2023-11-11,15.07,Auto-Debit,Completed
+698,16,2023-12-10,15.18,Auto-Debit,Completed
+699,16,2024-01-11,14.79,Auto-Debit,Completed
+700,16,2024-02-11,15.17,Auto-Debit,Completed
+701,16,2024-03-09,14.86,Auto-Debit,Completed
+702,16,2024-04-09,15.27,Auto-Debit,Completed
+703,16,2024-05-11,14.71,Auto-Debit,Completed
+704,16,2024-06-10,15.22,Auto-Debit,Completed
+705,16,2024-07-11,15.21,Auto-Debit,Failed
+706,16,2024-08-11,14.8,Auto-Debit,Completed
+707,16,2024-09-11,14.97,Auto-Debit,Completed
+708,16,2024-10-09,14.97,Auto-Debit,Completed
+709,16,2024-11-09,14.88,Auto-Debit,Completed
+710,16,2024-12-11,14.9,Auto-Debit,Completed
+711,16,2025-01-11,14.92,Auto-Debit,Completed
+712,16,2025-02-09,15.24,Auto-Debit,Completed
+713,17,2022-09-01,16.37,Credit Card,Failed
+714,17,2022-09-30,16.37,Credit Card,Completed
+715,17,2022-11-02,15.84,Credit Card,Completed
+716,17,2022-12-02,16.31,Credit Card,Completed
+717,17,2023-01-02,15.86,Credit Card,Completed
+718,17,2023-02-02,15.87,Credit Card,Completed
+719,17,2023-03-02,16.36,Credit Card,Completed
+720,17,2023-04-01,16.35,Credit Card,Completed
+721,17,2023-04-30,16.26,Credit Card,Completed
+722,17,2023-05-31,15.89,Credit Card,Completed
+723,17,2023-06-30,16.29,Credit Card,Completed
+724,17,2023-08-01,16.36,Credit Card,Completed
+725,17,2023-09-02,15.95,Credit Card,Completed
+726,17,2023-10-02,15.83,Credit Card,Completed
+727,17,2023-11-02,16.35,Credit Card,Completed
+728,17,2023-12-02,15.95,Credit Card,Completed
+729,17,2024-01-01,15.94,Credit Card,Completed
+730,17,2024-02-02,16.08,Credit Card,Completed
+731,17,2024-03-01,16.1,Credit Card,Completed
+732,17,2024-03-31,16.21,Credit Card,Completed
+733,17,2024-05-01,16.19,Credit Card,Completed
+734,17,2024-05-31,15.93,Credit Card,Completed
+735,17,2024-07-01,16.08,Credit Card,Completed
+736,17,2024-08-01,16.04,Credit Card,Completed
+737,17,2024-09-02,15.85,Credit Card,Completed
+738,17,2024-10-02,16.23,Credit Card,Completed
+739,17,2024-11-01,15.82,Credit Card,Completed
+740,17,2024-12-01,16.34,Credit Card,Completed
+741,17,2025-01-02,15.97,Credit Card,Completed
+742,17,2025-02-01,15.85,Credit Card,Completed
+743,17,2025-02-28,16.06,Credit Card,Completed
+744,17,2025-03-31,16.23,Credit Card,Completed
+745,17,2025-04-30,16.06,Credit Card,Completed
+746,17,2025-06-02,16.38,Credit Card,Completed
+747,17,2025-06-30,15.97,Credit Card,Completed
+748,17,2025-08-02,16.43,Credit Card,Completed
+749,17,2025-09-01,16.25,Credit Card,Completed
+750,17,2025-10-02,15.8,Credit Card,Completed
+751,17,2025-11-01,16.2,Credit Card,Completed
+752,17,2025-11-30,16.21,Credit Card,Completed
+753,17,2026-01-02,15.95,Credit Card,Completed
+754,17,2026-01-31,16.08,Credit Card,Completed
+755,17,2026-03-02,15.93,Credit Card,Completed
+756,17,2026-04-02,15.95,Credit Card,Completed
+757,17,2026-05-02,16.31,Credit Card,Completed
+758,17,2026-05-31,16.2,Credit Card,Failed
+759,17,2026-07-02,16.14,Credit Card,Completed
+760,18,2022-10-17,15.19,Auto-Debit,Completed
+761,18,2022-11-16,14.99,Auto-Debit,Completed
+762,18,2022-12-17,15.11,Auto-Debit,Completed
+763,18,2023-01-17,15.42,Auto-Debit,Completed
+764,18,2023-02-16,15.14,Auto-Debit,Completed
+765,18,2023-03-17,15.12,Auto-Debit,Completed
+766,18,2023-04-17,15.11,Auto-Debit,Completed
+767,18,2023-05-15,15.3,Auto-Debit,Completed
+768,18,2023-06-16,15.5,Auto-Debit,Completed
+769,18,2023-07-16,15.22,Auto-Debit,Completed
+770,18,2023-08-17,15.35,Auto-Debit,Completed
+771,18,2023-09-16,15.26,Auto-Debit,Completed
+772,18,2023-10-16,15.27,Auto-Debit,Completed
+773,18,2023-11-16,15.22,Auto-Debit,Completed
+774,18,2023-12-15,15.41,Auto-Debit,Completed
+775,18,2024-01-15,15.43,Auto-Debit,Completed
+776,18,2024-02-17,15.51,Auto-Debit,Completed
+777,18,2024-03-15,15.2,Auto-Debit,Completed
+778,18,2024-04-15,15.25,Auto-Debit,Completed
+779,18,2024-05-16,14.95,Auto-Debit,Completed
+780,18,2024-06-17,15.02,Auto-Debit,Completed
+781,18,2024-07-15,15.24,Auto-Debit,Completed
+782,18,2024-08-17,15.37,Auto-Debit,Completed
+783,18,2024-09-17,15.47,Auto-Debit,Completed
+784,18,2024-10-17,15.28,Auto-Debit,Completed
+785,18,2024-11-17,15.36,Auto-Debit,Completed
+786,18,2024-12-17,15.17,Auto-Debit,Completed
+787,18,2025-01-15,15.27,Auto-Debit,Completed
+788,18,2025-02-15,15.51,Auto-Debit,Completed
+789,18,2025-03-17,15.41,Auto-Debit,Completed
+790,18,2025-04-15,15.3,Auto-Debit,Completed
+791,18,2025-05-17,15.24,Auto-Debit,Completed
+792,18,2025-06-17,15.27,Auto-Debit,Completed
+793,18,2025-07-16,15.52,Auto-Debit,Failed
+794,18,2025-08-16,14.94,Auto-Debit,Completed
+795,18,2025-09-15,15,Auto-Debit,Completed
+796,18,2025-10-16,14.99,Auto-Debit,Completed
+797,18,2025-11-15,14.95,Auto-Debit,Completed
+798,18,2025-12-15,15.38,Auto-Debit,Completed
+799,18,2026-01-16,15.41,Auto-Debit,Completed
+800,18,2026-02-15,15.12,Auto-Debit,Completed
+801,18,2026-03-16,15.11,Auto-Debit,Completed
+802,18,2026-04-16,15.25,Auto-Debit,Completed
+803,18,2026-05-15,14.99,Auto-Debit,Completed
+804,18,2026-06-16,15.37,Auto-Debit,Completed
+805,18,2026-07-15,15.44,Auto-Debit,Pending
+806,19,2022-10-16,23.62,Bank Transfer,Completed
+807,19,2022-11-16,22.79,Bank Transfer,Completed
+808,19,2022-12-17,22.84,Bank Transfer,Completed
+809,19,2023-01-16,22.86,Bank Transfer,Completed
+810,19,2023-02-16,23.56,Bank Transfer,Completed
+811,19,2023-03-16,23.44,Bank Transfer,Completed
+812,19,2023-04-18,22.8,Bank Transfer,Completed
+813,19,2023-05-17,22.83,Bank Transfer,Completed
+814,19,2023-06-17,23.34,Bank Transfer,Completed
+815,19,2023-07-17,22.82,Bank Transfer,Completed
+816,19,2023-08-17,23.41,Bank Transfer,Completed
+817,19,2023-09-16,23.23,Bank Transfer,Completed
+818,19,2023-10-18,23.05,Bank Transfer,Completed
+819,19,2023-11-18,23.43,Bank Transfer,Completed
+820,19,2023-12-17,22.88,Bank Transfer,Completed
+821,19,2024-01-17,22.98,Bank Transfer,Completed
+822,19,2024-02-16,22.88,Bank Transfer,Completed
+823,19,2024-03-16,23.63,Bank Transfer,Completed
+824,19,2024-04-18,23.08,Bank Transfer,Completed
+825,19,2024-05-17,23.64,Bank Transfer,Completed
+826,19,2024-06-18,23.39,Bank Transfer,Completed
+827,19,2024-07-17,23.65,Bank Transfer,Completed
+828,19,2024-08-17,22.75,Bank Transfer,Completed
+829,19,2024-09-16,23.12,Bank Transfer,Completed
+830,19,2024-10-18,23.64,Bank Transfer,Completed
+831,19,2024-11-16,23.05,Bank Transfer,Completed
+832,19,2024-12-16,22.8,Bank Transfer,Completed
+833,19,2025-01-18,23.41,Bank Transfer,Completed
+834,19,2025-02-18,23.58,Bank Transfer,Completed
+835,19,2025-03-16,22.84,Bank Transfer,Completed
+836,19,2025-04-16,22.93,Bank Transfer,Completed
+837,19,2025-05-16,22.92,Bank Transfer,Completed
+838,19,2025-06-17,23.33,Bank Transfer,Completed
+839,19,2025-07-18,23.43,Bank Transfer,Completed
+840,19,2025-08-17,23.53,Bank Transfer,Completed
+841,19,2025-09-16,23.59,Bank Transfer,Completed
+842,19,2025-10-17,23.55,Bank Transfer,Completed
+843,19,2025-11-18,23.33,Bank Transfer,Completed
+844,19,2025-12-18,22.97,Bank Transfer,Completed
+845,19,2026-01-16,23.66,Bank Transfer,Completed
+846,19,2026-02-17,23.29,Bank Transfer,Completed
+847,19,2026-03-18,22.85,Bank Transfer,Completed
+848,19,2026-04-17,23.26,Bank Transfer,Completed
+849,19,2026-05-18,23.24,Bank Transfer,Completed
+850,19,2026-06-18,23.11,Bank Transfer,Completed
+851,19,2026-07-18,23.42,Bank Transfer,Completed
+852,20,2022-11-14,41.84,Credit Card,Completed
+853,20,2022-12-14,42.18,Credit Card,Completed
+854,20,2023-01-14,42.08,Credit Card,Completed
+855,20,2023-02-13,41.46,Credit Card,Completed
+856,20,2023-03-14,40.99,Credit Card,Completed
+857,20,2023-04-15,41.7,Credit Card,Completed
+858,20,2023-05-14,41.18,Credit Card,Completed
+859,20,2023-06-15,41.9,Credit Card,Completed
+860,20,2023-07-13,41.52,Credit Card,Completed
+861,20,2023-08-14,42.07,Credit Card,Completed
+862,20,2023-09-14,41.82,Credit Card,Completed
+863,20,2023-10-13,42.29,Credit Card,Completed
+864,20,2023-11-13,41.03,Credit Card,Completed
+865,20,2023-12-13,41.26,Credit Card,Completed
+866,20,2024-01-14,41.28,Credit Card,Completed
+867,20,2024-02-13,41.93,Credit Card,Completed
+868,20,2024-03-13,41.47,Credit Card,Completed
+869,20,2024-04-15,41.56,Credit Card,Completed
+870,20,2024-05-13,41.35,Credit Card,Completed
+871,20,2024-06-14,41.87,Credit Card,Completed
+872,20,2024-07-14,42.15,Credit Card,Completed
+873,20,2024-08-15,41.58,Credit Card,Completed
+874,21,2022-12-08,24.3,Auto-Debit,Completed
+875,21,2023-01-08,24.38,Auto-Debit,Completed
+876,21,2023-02-08,24.74,Auto-Debit,Completed
+877,21,2023-03-06,24.4,Auto-Debit,Completed
+878,21,2023-04-07,24.45,Auto-Debit,Completed
+879,21,2023-05-06,24.44,Auto-Debit,Completed
+880,21,2023-06-08,24.82,Auto-Debit,Completed
+881,21,2023-07-08,24.61,Auto-Debit,Completed
+882,21,2023-08-07,24.84,Auto-Debit,Completed
+883,21,2023-09-06,24.87,Auto-Debit,Completed
+884,21,2023-10-06,24.27,Auto-Debit,Completed
+885,21,2023-11-07,24.6,Auto-Debit,Completed
+886,21,2023-12-06,24.81,Auto-Debit,Completed
+887,21,2024-01-08,24.38,Auto-Debit,Completed
+888,21,2024-02-08,24.6,Auto-Debit,Completed
+889,21,2024-03-06,24.24,Auto-Debit,Completed
+890,21,2024-04-08,24.52,Auto-Debit,Completed
+891,21,2024-05-08,24.78,Auto-Debit,Completed
+892,21,2024-06-06,24.19,Auto-Debit,Completed
+893,21,2024-07-08,24.3,Auto-Debit,Completed
+894,21,2024-08-08,24.5,Auto-Debit,Completed
+895,21,2024-09-08,24.3,Auto-Debit,Completed
+896,21,2024-10-07,24.94,Auto-Debit,Completed
+897,21,2024-11-06,24.86,Auto-Debit,Completed
+898,21,2024-12-06,24.17,Auto-Debit,Completed
+899,21,2025-01-06,24.38,Auto-Debit,Completed
+900,21,2025-02-08,24.18,Auto-Debit,Completed
+901,21,2025-03-08,24.5,Auto-Debit,Completed
+902,21,2025-04-07,24.14,Auto-Debit,Completed
+903,21,2025-05-07,24.73,Auto-Debit,Completed
+904,21,2025-06-06,24.83,Auto-Debit,Completed
+905,21,2025-07-08,24.91,Auto-Debit,Completed
+906,21,2025-08-08,24.22,Auto-Debit,Completed
+907,21,2025-09-08,25.05,Auto-Debit,Completed
+908,21,2025-10-07,24.54,Auto-Debit,Completed
+909,21,2025-11-07,24.6,Auto-Debit,Completed
+910,21,2025-12-07,24.62,Auto-Debit,Completed
+911,21,2026-01-06,24.35,Auto-Debit,Completed
+912,21,2026-02-08,24.46,Auto-Debit,Completed
+913,21,2026-03-08,24.5,Auto-Debit,Completed
+914,21,2026-04-08,24.96,Auto-Debit,Completed
+915,21,2026-05-07,24.57,Auto-Debit,Completed
+916,21,2026-06-07,24.2,Auto-Debit,Completed
+917,21,2026-07-08,24.92,Auto-Debit,Completed
+918,22,2022-12-30,81.6,Bank Transfer,Completed
+919,22,2023-01-28,83.57,Bank Transfer,Completed
+920,22,2023-02-28,80.7,Bank Transfer,Completed
+921,22,2023-03-29,82.88,Bank Transfer,Completed
+922,22,2023-04-29,80.96,Bank Transfer,Completed
+923,22,2023-05-29,81.34,Bank Transfer,Completed
+924,22,2023-06-30,81.44,Bank Transfer,Completed
+925,22,2023-07-28,82.42,Bank Transfer,Completed
+926,22,2023-08-30,81.13,Bank Transfer,Completed
+927,22,2023-09-28,83.68,Bank Transfer,Completed
+928,22,2023-10-30,80.7,Bank Transfer,Completed
+929,22,2023-11-28,83.68,Bank Transfer,Completed
+930,22,2023-12-30,81.41,Bank Transfer,Completed
+931,22,2024-01-29,82.21,Bank Transfer,Completed
+932,22,2024-02-28,80.79,Bank Transfer,Completed
+933,22,2024-03-28,81.29,Bank Transfer,Completed
+934,22,2024-04-29,82.62,Bank Transfer,Completed
+935,22,2024-05-28,82.9,Bank Transfer,Completed
+936,22,2024-06-29,81.9,Bank Transfer,Completed
+937,22,2024-07-30,81.22,Bank Transfer,Completed
+938,22,2024-08-30,81.43,Bank Transfer,Completed
+939,22,2024-09-29,80.68,Bank Transfer,Completed
+940,22,2024-10-29,83.22,Bank Transfer,Completed
+941,22,2024-11-29,81.49,Bank Transfer,Completed
+942,22,2024-12-28,80.76,Bank Transfer,Completed
+943,22,2025-01-30,80.63,Bank Transfer,Completed
+944,22,2025-03-02,80.83,Bank Transfer,Completed
+945,22,2025-03-30,83.41,Bank Transfer,Completed
+946,22,2025-04-28,82.84,Bank Transfer,Completed
+947,22,2025-05-29,81.95,Bank Transfer,Completed
+948,22,2025-06-29,82.38,Bank Transfer,Completed
+949,22,2025-07-29,80.76,Bank Transfer,Completed
+950,22,2025-08-30,82.55,Bank Transfer,Completed
+951,22,2025-09-29,82.58,Bank Transfer,Completed
+952,22,2025-10-30,83.41,Bank Transfer,Completed
+953,22,2025-11-28,80.97,Bank Transfer,Completed
+954,22,2025-12-29,82.81,Bank Transfer,Completed
+955,22,2026-01-29,83.77,Bank Transfer,Completed
+956,22,2026-02-28,82.23,Bank Transfer,Completed
+957,22,2026-03-28,81.21,Bank Transfer,Completed
+958,22,2026-04-29,82.64,Bank Transfer,Completed
+959,22,2026-05-28,81.79,Bank Transfer,Completed
+960,22,2026-06-28,81.38,Bank Transfer,Completed
+961,23,2022-12-29,15.18,Check,Completed
+962,23,2023-01-28,14.85,Check,Failed
+963,23,2023-03-02,15.23,Check,Completed
+964,23,2023-03-29,14.85,Check,Completed
+965,23,2023-04-30,15.15,Check,Completed
+966,23,2023-05-29,14.71,Check,Completed
+967,23,2023-06-28,15.02,Check,Completed
+968,23,2023-07-28,14.9,Check,Completed
+969,23,2023-08-29,15.05,Check,Completed
+970,23,2023-09-28,14.93,Check,Completed
+971,23,2023-10-28,15.03,Check,Completed
+972,23,2023-11-29,14.73,Check,Completed
+973,24,2023-01-31,15.1,Auto-Debit,Completed
+974,24,2023-03-02,14.82,Auto-Debit,Completed
+975,24,2023-03-31,15.28,Auto-Debit,Completed
+976,24,2023-04-30,14.95,Auto-Debit,Completed
+977,24,2023-05-30,14.7,Auto-Debit,Completed
+978,24,2023-06-30,15.13,Auto-Debit,Completed
+979,24,2023-07-31,15.03,Auto-Debit,Completed
+980,24,2023-08-29,15.28,Auto-Debit,Completed
+981,24,2023-09-29,14.8,Auto-Debit,Completed
+982,24,2023-10-31,15.01,Auto-Debit,Completed
+983,24,2023-12-01,14.86,Auto-Debit,Completed
+984,24,2023-12-29,14.91,Auto-Debit,Completed
+985,24,2024-01-30,14.75,Auto-Debit,Completed
+986,24,2024-03-01,14.86,Auto-Debit,Completed
+987,24,2024-03-30,14.81,Auto-Debit,Completed
+988,24,2024-04-29,14.83,Auto-Debit,Completed
+989,24,2024-05-30,14.75,Auto-Debit,Completed
+990,24,2024-06-30,14.95,Auto-Debit,Completed
+991,24,2024-07-31,15.24,Auto-Debit,Completed
+992,24,2024-08-31,15.27,Auto-Debit,Completed
+993,24,2024-10-01,14.74,Auto-Debit,Completed
+994,24,2024-10-29,15.22,Auto-Debit,Completed
+995,24,2024-11-30,14.89,Auto-Debit,Completed
+996,24,2024-12-29,14.88,Auto-Debit,Completed
+997,24,2025-01-30,15.25,Auto-Debit,Completed
+998,24,2025-03-03,14.76,Auto-Debit,Completed
+999,24,2025-03-31,15.16,Auto-Debit,Completed
+1000,24,2025-05-01,15.27,Auto-Debit,Completed
+1001,24,2025-05-30,15.21,Auto-Debit,Completed
+1002,24,2025-06-29,15.19,Auto-Debit,Completed
+1003,24,2025-07-30,14.73,Auto-Debit,Completed
+1004,24,2025-08-30,14.74,Auto-Debit,Completed
+1005,24,2025-09-29,15.05,Auto-Debit,Completed
+1006,24,2025-10-31,15.05,Auto-Debit,Completed
+1007,24,2025-11-29,14.76,Auto-Debit,Completed
+1008,24,2025-12-31,15.22,Auto-Debit,Completed
+1009,24,2026-01-29,15.1,Auto-Debit,Completed
+1010,24,2026-03-01,15.01,Auto-Debit,Completed
+1011,24,2026-03-29,14.88,Auto-Debit,Completed
+1012,24,2026-04-29,15.18,Auto-Debit,Completed
+1013,24,2026-05-29,15.15,Auto-Debit,Completed
+1014,24,2026-06-30,15.04,Auto-Debit,Completed
+1015,25,2023-01-31,48.65,Auto-Debit,Completed
+1016,25,2023-03-01,47.6,Auto-Debit,Completed
+1017,25,2023-03-31,47.33,Auto-Debit,Completed
+1018,25,2023-04-30,48.46,Auto-Debit,Completed
+1019,25,2023-05-29,48.8,Auto-Debit,Completed
+1020,25,2023-06-30,47.54,Auto-Debit,Completed
+1021,25,2023-07-31,48.85,Auto-Debit,Completed
+1022,25,2023-08-30,48.46,Auto-Debit,Completed
+1023,25,2023-10-01,47.74,Auto-Debit,Completed
+1024,25,2023-10-31,48.69,Auto-Debit,Failed
+1025,25,2023-12-01,47.92,Auto-Debit,Completed
+1026,25,2023-12-29,48.77,Auto-Debit,Completed
+1027,25,2024-01-29,48.9,Auto-Debit,Completed
+1028,25,2024-03-01,47.79,Auto-Debit,Completed
+1029,25,2024-03-29,48.12,Auto-Debit,Completed
+1030,25,2024-04-30,47.91,Auto-Debit,Completed
+1031,25,2024-05-29,48.81,Auto-Debit,Completed
+1032,25,2024-06-30,48.24,Auto-Debit,Completed
+1033,25,2024-07-29,48.64,Auto-Debit,Completed
+1034,25,2024-08-31,48.85,Auto-Debit,Completed
+1035,25,2024-09-30,47.51,Auto-Debit,Completed
+1036,25,2024-10-29,48.22,Auto-Debit,Completed
+1037,25,2024-12-01,48.29,Auto-Debit,Completed
+1038,25,2024-12-31,47.95,Auto-Debit,Completed
+1039,25,2025-01-30,48.82,Auto-Debit,Completed
+1040,25,2025-03-03,48.2,Auto-Debit,Completed
+1041,25,2025-03-29,48.73,Auto-Debit,Completed
+1042,25,2025-04-30,47.66,Auto-Debit,Completed
+1043,25,2025-05-29,47.45,Auto-Debit,Completed
+1044,25,2025-06-30,47.24,Auto-Debit,Completed
+1045,25,2025-07-29,48.3,Auto-Debit,Completed
+1046,25,2025-08-29,48.29,Auto-Debit,Completed
+1047,25,2025-10-01,47.66,Auto-Debit,Completed
+1048,25,2025-10-30,48.53,Auto-Debit,Completed
+1049,25,2025-11-30,47.98,Auto-Debit,Completed
+1050,25,2025-12-31,48.19,Auto-Debit,Completed
+1051,25,2026-01-31,48.15,Auto-Debit,Completed
+1052,25,2026-03-02,47.64,Auto-Debit,Completed
+1053,25,2026-03-29,47.36,Auto-Debit,Completed
+1054,25,2026-04-29,48.62,Auto-Debit,Completed
+1055,25,2026-05-31,48.28,Auto-Debit,Completed
+1056,25,2026-06-30,47.85,Auto-Debit,Completed
+1057,26,2023-03-09,37.89,Bank Transfer,Completed
+1058,26,2023-04-10,37.8,Bank Transfer,Completed
+1059,26,2023-05-10,37.53,Bank Transfer,Completed
+1060,26,2023-06-09,38.7,Bank Transfer,Completed
+1061,26,2023-07-08,38.47,Bank Transfer,Completed
+1062,26,2023-08-10,38.28,Bank Transfer,Completed
+1063,26,2023-09-10,38.03,Bank Transfer,Completed
+1064,26,2023-10-08,37.8,Bank Transfer,Completed
+1065,26,2023-11-08,38.72,Bank Transfer,Completed
+1066,26,2023-12-09,38.06,Bank Transfer,Completed
+1067,26,2024-01-10,38.61,Bank Transfer,Completed
+1068,26,2024-02-09,38.66,Bank Transfer,Completed
+1069,26,2024-03-10,38.12,Bank Transfer,Completed
+1070,26,2024-04-09,38,Bank Transfer,Completed
+1071,26,2024-05-09,37.88,Bank Transfer,Failed
+1072,26,2024-06-08,38.3,Bank Transfer,Completed
+1073,26,2024-07-10,37.63,Bank Transfer,Completed
+1074,26,2024-08-10,37.9,Bank Transfer,Completed
+1075,26,2024-09-08,37.85,Bank Transfer,Completed
+1076,26,2024-10-08,37.85,Bank Transfer,Completed
+1077,26,2024-11-08,37.42,Bank Transfer,Completed
+1078,26,2024-12-08,38.72,Bank Transfer,Completed
+1079,27,2023-03-03,67.84,Bank Transfer,Completed
+1080,27,2023-04-01,68.88,Bank Transfer,Completed
+1081,27,2023-05-03,67.3,Bank Transfer,Completed
+1082,27,2023-06-03,67.05,Bank Transfer,Completed
+1083,27,2023-07-02,67.62,Bank Transfer,Completed
+1084,27,2023-08-02,67.94,Bank Transfer,Completed
+1085,27,2023-09-01,67.74,Bank Transfer,Completed
+1086,27,2023-10-03,68.55,Bank Transfer,Completed
+1087,27,2023-11-02,67.13,Bank Transfer,Completed
+1088,27,2023-12-01,68.59,Bank Transfer,Completed
+1089,27,2024-01-03,67.68,Bank Transfer,Completed
+1090,27,2024-02-03,67.22,Bank Transfer,Completed
+1091,27,2024-03-02,69.19,Bank Transfer,Completed
+1092,27,2024-04-02,67.53,Bank Transfer,Completed
+1093,27,2024-05-01,68.15,Bank Transfer,Completed
+1094,27,2024-06-01,69.56,Bank Transfer,Completed
+1095,27,2024-07-03,68.52,Bank Transfer,Completed
+1096,27,2024-08-01,68.81,Bank Transfer,Completed
+1097,27,2024-09-02,68.29,Bank Transfer,Completed
+1098,27,2024-10-03,69.01,Bank Transfer,Completed
+1099,27,2024-11-01,67.59,Bank Transfer,Completed
+1100,27,2024-12-03,67.26,Bank Transfer,Completed
+1101,27,2025-01-01,68.48,Bank Transfer,Completed
+1102,27,2025-02-03,68.39,Bank Transfer,Completed
+1103,27,2025-03-03,67.09,Bank Transfer,Completed
+1104,27,2025-04-02,69.49,Bank Transfer,Completed
+1105,27,2025-05-03,69.46,Bank Transfer,Completed
+1106,27,2025-06-03,67.33,Bank Transfer,Completed
+1107,27,2025-07-01,68.19,Bank Transfer,Completed
+1108,27,2025-08-03,68.13,Bank Transfer,Completed
+1109,27,2025-09-01,67.71,Bank Transfer,Completed
+1110,27,2025-10-03,68.12,Bank Transfer,Completed
+1111,27,2025-11-02,69.43,Bank Transfer,Completed
+1112,27,2025-12-02,68.48,Bank Transfer,Completed
+1113,27,2026-01-03,68.99,Bank Transfer,Completed
+1114,27,2026-02-02,69.49,Bank Transfer,Completed
+1115,27,2026-03-02,69.72,Bank Transfer,Completed
+1116,27,2026-04-02,68.86,Bank Transfer,Completed
+1117,27,2026-05-01,67.04,Bank Transfer,Completed
+1118,27,2026-06-01,67.51,Bank Transfer,Completed
+1119,27,2026-07-02,69.09,Bank Transfer,Completed
+1120,28,2023-03-10,42.99,Check,Completed
+1121,28,2023-04-10,41.77,Check,Completed
+1122,28,2023-05-09,42.42,Check,Completed
+1123,28,2023-06-09,42.11,Check,Completed
+1124,28,2023-07-09,41.72,Check,Completed
+1125,28,2023-08-09,42.4,Check,Completed
+1126,28,2023-09-08,42.65,Check,Completed
+1127,28,2023-10-09,41.59,Check,Completed
+1128,28,2023-11-10,42.24,Check,Completed
+1129,28,2023-12-09,41.56,Check,Completed
+1130,28,2024-01-09,42.05,Check,Completed
+1131,28,2024-02-10,42.43,Check,Completed
+1132,28,2024-03-08,41.65,Check,Completed
+1133,28,2024-04-10,43.05,Check,Completed
+1134,28,2024-05-09,42.93,Check,Failed
+1135,29,2023-03-05,14.76,Auto-Debit,Completed
+1136,29,2023-04-04,15.25,Auto-Debit,Completed
+1137,29,2023-05-05,15.14,Auto-Debit,Completed
+1138,29,2023-06-05,14.98,Auto-Debit,Completed
+1139,29,2023-07-05,15.29,Auto-Debit,Completed
+1140,29,2023-08-04,15.06,Auto-Debit,Completed
+1141,29,2023-09-05,14.94,Auto-Debit,Completed
+1142,29,2023-10-05,15.15,Auto-Debit,Completed
+1143,29,2023-11-04,15.23,Auto-Debit,Completed
+1144,29,2023-12-05,14.98,Auto-Debit,Completed
+1145,29,2024-01-03,14.97,Auto-Debit,Completed
+1146,29,2024-02-04,15.25,Auto-Debit,Completed
+1147,29,2024-03-05,15.22,Auto-Debit,Completed
+1148,29,2024-04-05,14.96,Auto-Debit,Completed
+1149,29,2024-05-03,15.07,Auto-Debit,Completed
+1150,29,2024-06-04,15.24,Auto-Debit,Completed
+1151,29,2024-07-05,14.79,Auto-Debit,Completed
+1152,29,2024-08-05,15.12,Auto-Debit,Completed
+1153,29,2024-09-03,15.25,Auto-Debit,Completed
+1154,29,2024-10-05,15.29,Auto-Debit,Completed
+1155,29,2024-11-05,14.89,Auto-Debit,Completed
+1156,29,2024-12-03,15.27,Auto-Debit,Completed
+1157,29,2025-01-04,15.25,Auto-Debit,Completed
+1158,29,2025-02-03,15.21,Auto-Debit,Completed
+1159,29,2025-03-04,14.87,Auto-Debit,Completed
+1160,29,2025-04-03,15.21,Auto-Debit,Completed
+1161,29,2025-05-03,15.21,Auto-Debit,Completed
+1162,29,2025-06-03,14.81,Auto-Debit,Completed
+1163,29,2025-07-04,14.94,Auto-Debit,Completed
+1164,29,2025-08-03,14.94,Auto-Debit,Completed
+1165,29,2025-09-05,14.88,Auto-Debit,Completed
+1166,29,2025-10-05,14.76,Auto-Debit,Completed
+1167,29,2025-11-03,15.11,Auto-Debit,Completed
+1168,29,2025-12-03,14.95,Auto-Debit,Completed
+1169,29,2026-01-05,15.04,Auto-Debit,Completed
+1170,29,2026-02-03,15.15,Auto-Debit,Completed
+1171,29,2026-03-04,15.2,Auto-Debit,Completed
+1172,29,2026-04-05,15.24,Auto-Debit,Failed
+1173,29,2026-05-03,15.21,Auto-Debit,Completed
+1174,29,2026-06-04,15.28,Auto-Debit,Completed
+1175,29,2026-07-05,14.96,Auto-Debit,Completed
+1176,30,2023-03-23,25.07,Check,Completed
+1177,30,2023-04-21,25.4,Check,Completed
+1178,30,2023-05-23,25.75,Check,Completed
+1179,30,2023-06-23,26,Check,Completed
+1180,30,2023-07-21,25.48,Check,Completed
+1181,30,2023-08-22,25.58,Check,Completed
+1182,30,2023-09-23,25.48,Check,Completed
+1183,30,2023-10-23,25.51,Check,Completed
+1184,30,2023-11-22,25.74,Check,Completed
+1185,30,2023-12-21,25.64,Check,Completed
+1186,30,2024-01-21,25.43,Check,Completed
+1187,30,2024-02-21,24.99,Check,Completed
+1188,30,2024-03-22,25.7,Check,Completed
+1189,30,2024-04-22,25.03,Check,Completed
+1190,30,2024-05-22,25.3,Check,Failed
+1191,30,2024-06-23,25.64,Check,Completed
+1192,30,2024-07-23,25.07,Check,Completed
+1193,30,2024-08-21,25.22,Check,Completed
+1194,30,2024-09-22,25.82,Check,Completed
+1195,30,2024-10-21,25.13,Check,Completed
+1196,30,2024-11-22,25.38,Check,Completed
+1197,30,2024-12-21,25.92,Check,Completed
+1198,30,2025-01-22,25.05,Check,Completed
+1199,30,2025-02-21,25.37,Check,Completed
+1200,30,2025-03-21,25.91,Check,Completed
+1201,30,2025-04-21,25.5,Check,Completed
+1202,30,2025-05-23,25.41,Check,Completed
+1203,30,2025-06-21,25.06,Check,Completed
+1204,30,2025-07-23,25.26,Check,Completed
+1205,30,2025-08-21,25.89,Check,Completed
+1206,30,2025-09-23,25.34,Check,Completed
+1207,30,2025-10-22,25.79,Check,Failed
+1208,30,2025-11-23,25.68,Check,Completed
+1209,30,2025-12-22,25.29,Check,Completed
+1210,30,2026-01-22,25.37,Check,Completed
+1211,30,2026-02-21,25.42,Check,Completed
+1212,30,2026-03-21,25.88,Check,Completed
+1213,30,2026-04-22,25.95,Check,Completed
+1214,30,2026-05-22,25.58,Check,Completed
+1215,30,2026-06-23,25.08,Check,Completed
+1216,31,2023-04-13,87.32,Auto-Debit,Completed
+1217,31,2023-05-12,86.73,Auto-Debit,Completed
+1218,31,2023-06-11,85.22,Auto-Debit,Completed
+1219,31,2023-07-13,84.15,Auto-Debit,Completed
+1220,31,2023-08-12,85.4,Auto-Debit,Completed
+1221,31,2023-09-13,85.32,Auto-Debit,Completed
+1222,31,2023-10-13,85.67,Auto-Debit,Completed
+1223,31,2023-11-13,85.1,Auto-Debit,Completed
+1224,31,2023-12-12,85.49,Auto-Debit,Completed
+1225,31,2024-01-11,84.98,Auto-Debit,Completed
+1226,31,2024-02-13,85.88,Auto-Debit,Completed
+1227,31,2024-03-13,86.13,Auto-Debit,Completed
+1228,31,2024-04-12,84.34,Auto-Debit,Completed
+1229,31,2024-05-13,84.05,Auto-Debit,Completed
+1230,31,2024-06-11,85.61,Auto-Debit,Completed
+1231,31,2024-07-13,83.95,Auto-Debit,Completed
+1232,31,2024-08-11,83.96,Auto-Debit,Failed
+1233,31,2024-09-13,85.96,Auto-Debit,Completed
+1234,31,2024-10-11,86.18,Auto-Debit,Completed
+1235,31,2024-11-12,86.88,Auto-Debit,Completed
+1236,31,2024-12-12,86.28,Auto-Debit,Completed
+1237,31,2025-01-12,84.95,Auto-Debit,Completed
+1238,31,2025-02-11,86.23,Auto-Debit,Completed
+1239,31,2025-03-11,84.69,Auto-Debit,Completed
+1240,31,2025-04-11,86.91,Auto-Debit,Completed
+1241,31,2025-05-12,85.43,Auto-Debit,Completed
+1242,31,2025-06-13,84.08,Auto-Debit,Failed
+1243,31,2025-07-12,84.93,Auto-Debit,Completed
+1244,31,2025-08-11,86.36,Auto-Debit,Completed
+1245,31,2025-09-13,86.24,Auto-Debit,Completed
+1246,31,2025-10-13,85.35,Auto-Debit,Completed
+1247,31,2025-11-12,86.95,Auto-Debit,Failed
+1248,31,2025-12-12,85.39,Auto-Debit,Completed
+1249,31,2026-01-12,86.84,Auto-Debit,Completed
+1250,31,2026-02-13,86.73,Auto-Debit,Completed
+1251,31,2026-03-13,85.69,Auto-Debit,Completed
+1252,31,2026-04-12,86.25,Auto-Debit,Completed
+1253,31,2026-05-11,84.84,Auto-Debit,Completed
+1254,31,2026-06-12,85.1,Auto-Debit,Completed
+1255,31,2026-07-12,84.3,Auto-Debit,Completed
+1256,32,2023-05-25,269.79,Credit Card,Completed
+1257,32,2023-06-25,274.64,Credit Card,Completed
+1258,32,2023-07-26,275.46,Credit Card,Completed
+1259,32,2023-08-27,275.53,Credit Card,Completed
+1260,32,2023-09-27,279.24,Credit Card,Completed
+1261,32,2023-10-25,269.46,Credit Card,Completed
+1262,32,2023-11-26,278.96,Credit Card,Failed
+1263,32,2023-12-26,276.2,Credit Card,Completed
+1264,32,2024-01-25,272.16,Credit Card,Completed
+1265,32,2024-02-25,278.18,Credit Card,Failed
+1266,33,2023-06-02,15.11,Credit Card,Completed
+1267,33,2023-07-03,15.13,Credit Card,Completed
+1268,33,2023-08-02,14.93,Credit Card,Completed
+1269,33,2023-09-04,15.28,Credit Card,Completed
+1270,33,2023-10-02,14.91,Credit Card,Completed
+1271,33,2023-11-03,15.25,Credit Card,Completed
+1272,33,2023-12-02,14.92,Credit Card,Completed
+1273,33,2024-01-02,14.73,Credit Card,Completed
+1274,33,2024-02-02,15.03,Credit Card,Completed
+1275,33,2024-03-02,14.75,Credit Card,Completed
+1276,33,2024-04-03,15.15,Credit Card,Completed
+1277,33,2024-05-03,15.09,Credit Card,Completed
+1278,33,2024-06-03,14.88,Credit Card,Completed
+1279,33,2024-07-03,15.12,Credit Card,Failed
+1280,34,2023-06-10,29.57,Credit Card,Completed
+1281,34,2023-07-11,29.6,Credit Card,Completed
+1282,34,2023-08-10,29.75,Credit Card,Completed
+1283,34,2023-09-11,29.95,Credit Card,Completed
+1284,34,2023-10-12,29.23,Credit Card,Completed
+1285,34,2023-11-12,29.44,Credit Card,Completed
+1286,34,2023-12-12,28.91,Credit Card,Completed
+1287,34,2024-01-10,29.52,Credit Card,Completed
+1288,34,2024-02-11,29.7,Credit Card,Completed
+1289,34,2024-03-10,29.89,Credit Card,Completed
+1290,34,2024-04-12,29.1,Credit Card,Completed
+1291,34,2024-05-11,29.01,Credit Card,Completed
+1292,34,2024-06-12,28.94,Credit Card,Completed
+1293,34,2024-07-12,29.84,Credit Card,Completed
+1294,34,2024-08-11,29.65,Credit Card,Completed
+1295,34,2024-09-11,29.3,Credit Card,Completed
+1296,34,2024-10-11,29.22,Credit Card,Completed
+1297,34,2024-11-12,29.91,Credit Card,Completed
+1298,34,2024-12-10,29.71,Credit Card,Completed
+1299,34,2025-01-10,29.67,Credit Card,Completed
+1300,34,2025-02-11,29.1,Credit Card,Completed
+1301,34,2025-03-10,29.47,Credit Card,Completed
+1302,34,2025-04-10,29.9,Credit Card,Failed
+1303,35,2023-07-17,15.85,Credit Card,Completed
+1304,35,2023-08-17,15.65,Credit Card,Completed
+1305,35,2023-09-18,15.71,Credit Card,Completed
+1306,35,2023-10-18,16.05,Credit Card,Completed
+1307,35,2023-11-17,15.8,Credit Card,Completed
+1308,35,2023-12-18,15.64,Credit Card,Completed
+1309,35,2024-01-17,16.23,Credit Card,Completed
+1310,35,2024-02-17,15.97,Credit Card,Completed
+1311,35,2024-03-17,16.11,Credit Card,Completed
+1312,35,2024-04-17,15.98,Credit Card,Completed
+1313,35,2024-05-18,15.91,Credit Card,Completed
+1314,35,2024-06-17,15.85,Credit Card,Completed
+1315,35,2024-07-19,16.13,Credit Card,Completed
+1316,35,2024-08-19,16.21,Credit Card,Failed
+1317,35,2024-09-18,15.88,Credit Card,Completed
+1318,35,2024-10-19,15.9,Credit Card,Completed
+1319,35,2024-11-18,16.1,Credit Card,Completed
+1320,35,2024-12-19,15.69,Credit Card,Completed
+1321,35,2025-01-18,16.02,Credit Card,Completed
+1322,35,2025-02-19,16.24,Credit Card,Completed
+1323,35,2025-03-18,15.66,Credit Card,Completed
+1324,35,2025-04-18,15.67,Credit Card,Completed
+1325,35,2025-05-19,15.74,Credit Card,Completed
+1326,35,2025-06-18,16.07,Credit Card,Completed
+1327,35,2025-07-18,15.65,Credit Card,Completed
+1328,35,2025-08-19,15.8,Credit Card,Completed
+1329,35,2025-09-17,15.95,Credit Card,Completed
+1330,35,2025-10-19,16.1,Credit Card,Completed
+1331,35,2025-11-17,15.99,Credit Card,Completed
+1332,35,2025-12-17,15.89,Credit Card,Completed
+1333,35,2026-01-17,16.02,Credit Card,Completed
+1334,35,2026-02-18,15.89,Credit Card,Completed
+1335,35,2026-03-17,15.85,Credit Card,Completed
+1336,35,2026-04-18,16.25,Credit Card,Completed
+1337,35,2026-05-18,15.77,Credit Card,Completed
+1338,35,2026-06-19,16,Credit Card,Completed
+1339,35,2026-07-19,16.11,Credit Card,Completed
+1340,36,2023-09-09,15.09,Auto-Debit,Completed
+1341,36,2023-10-08,14.83,Auto-Debit,Failed
+1342,36,2023-11-08,15.11,Auto-Debit,Completed
+1343,36,2023-12-08,14.83,Auto-Debit,Completed
+1344,36,2024-01-07,15.09,Auto-Debit,Failed
+1345,36,2024-02-08,15.29,Auto-Debit,Completed
+1346,36,2024-03-07,14.79,Auto-Debit,Completed
+1347,36,2024-04-07,15.12,Auto-Debit,Completed
+1348,36,2024-05-07,15.14,Auto-Debit,Completed
+1349,36,2024-06-07,14.82,Auto-Debit,Completed
+1350,36,2024-07-09,14.95,Auto-Debit,Completed
+1351,36,2024-08-08,14.74,Auto-Debit,Completed
+1352,36,2024-09-09,14.97,Auto-Debit,Completed
+1353,36,2024-10-08,15.03,Auto-Debit,Completed
+1354,36,2024-11-07,15.1,Auto-Debit,Failed
+1355,36,2024-12-08,14.75,Auto-Debit,Completed
+1356,36,2025-01-09,14.84,Auto-Debit,Completed
+1357,36,2025-02-08,14.86,Auto-Debit,Completed
+1358,36,2025-03-09,15.25,Auto-Debit,Completed
+1359,36,2025-04-07,15.25,Auto-Debit,Completed
+1360,36,2025-05-09,15.04,Auto-Debit,Completed
+1361,36,2025-06-08,14.82,Auto-Debit,Completed
+1362,36,2025-07-07,14.76,Auto-Debit,Completed
+1363,36,2025-08-09,15.17,Auto-Debit,Completed
+1364,36,2025-09-09,15.28,Auto-Debit,Completed
+1365,36,2025-10-07,15.08,Auto-Debit,Completed
+1366,36,2025-11-07,15.24,Auto-Debit,Completed
+1367,36,2025-12-08,14.95,Auto-Debit,Completed
+1368,36,2026-01-08,15.14,Auto-Debit,Completed
+1369,36,2026-02-09,15.16,Auto-Debit,Completed
+1370,36,2026-03-07,15.22,Auto-Debit,Completed
+1371,36,2026-04-07,15.08,Auto-Debit,Completed
+1372,36,2026-05-09,15.17,Auto-Debit,Completed
+1373,36,2026-06-07,14.8,Auto-Debit,Completed
+1374,36,2026-07-07,14.98,Auto-Debit,Completed
+1375,37,2023-07-14,31.59,Credit Card,Completed
+1376,37,2023-08-15,31.59,Credit Card,Completed
+1377,37,2023-09-16,31.13,Credit Card,Completed
+1378,37,2023-10-15,31.65,Credit Card,Completed
+1379,37,2023-11-15,31.61,Credit Card,Completed
+1380,37,2023-12-16,31,Credit Card,Completed
+1381,37,2024-01-16,31.12,Credit Card,Completed
+1382,37,2024-02-15,30.66,Credit Card,Completed
+1383,37,2024-03-14,31.36,Credit Card,Completed
+1384,37,2024-04-16,30.91,Credit Card,Completed
+1385,37,2024-05-15,30.54,Credit Card,Completed
+1386,37,2024-06-16,31.72,Credit Card,Completed
+1387,37,2024-07-16,30.8,Credit Card,Completed
+1388,37,2024-08-14,31.38,Credit Card,Completed
+1389,37,2024-09-16,31.1,Credit Card,Completed
+1390,37,2024-10-14,31.62,Credit Card,Completed
+1391,37,2024-11-15,30.95,Credit Card,Completed
+1392,37,2024-12-16,31.1,Credit Card,Completed
+1393,37,2025-01-16,30.71,Credit Card,Completed
+1394,37,2025-02-16,31.03,Credit Card,Failed
+1395,38,2023-08-02,21.7,Check,Completed
+1396,38,2023-09-01,21.17,Check,Completed
+1397,38,2023-09-30,21.73,Check,Completed
+1398,38,2023-10-31,21.56,Check,Completed
+1399,38,2023-12-02,21.71,Check,Completed
+1400,38,2024-01-02,21.65,Check,Completed
+1401,38,2024-02-02,21.7,Check,Completed
+1402,38,2024-03-01,21.41,Check,Completed
+1403,38,2024-03-31,21.87,Check,Completed
+1404,38,2024-05-02,21.74,Check,Completed
+1405,38,2024-06-02,21.83,Check,Completed
+1406,38,2024-07-01,21.8,Check,Completed
+1407,38,2024-08-01,21.58,Check,Completed
+1408,38,2024-08-31,21.3,Check,Completed
+1409,38,2024-09-30,21.65,Check,Completed
+1410,38,2024-10-31,21.37,Check,Completed
+1411,38,2024-12-02,21.7,Check,Completed
+1412,38,2024-12-31,21.18,Check,Completed
+1413,38,2025-02-02,21.54,Check,Completed
+1414,38,2025-03-02,21.16,Check,Completed
+1415,38,2025-04-02,21.44,Check,Completed
+1416,38,2025-05-02,21.49,Check,Completed
+1417,38,2025-06-01,21.31,Check,Completed
+1418,38,2025-06-30,21.62,Check,Completed
+1419,38,2025-07-31,21.25,Check,Completed
+1420,38,2025-08-31,21.77,Check,Completed
+1421,38,2025-09-30,21.95,Check,Completed
+1422,38,2025-11-02,21.25,Check,Completed
+1423,38,2025-11-30,21.69,Check,Completed
+1424,38,2026-01-01,21.42,Check,Completed
+1425,38,2026-02-02,21.82,Check,Completed
+1426,38,2026-02-28,21.21,Check,Completed
+1427,38,2026-04-02,21.25,Check,Completed
+1428,38,2026-05-02,21.26,Check,Completed
+1429,38,2026-05-31,21.85,Check,Completed
+1430,38,2026-06-30,21.23,Check,Completed
+1431,39,2023-07-28,15.03,Auto-Debit,Completed
+1432,39,2023-08-29,15.13,Auto-Debit,Completed
+1433,39,2023-09-28,15.04,Auto-Debit,Completed
+1434,39,2023-10-28,14.77,Auto-Debit,Completed
+1435,39,2023-11-28,15.14,Auto-Debit,Completed
+1436,39,2023-12-29,15.1,Auto-Debit,Completed
+1437,39,2024-01-29,14.88,Auto-Debit,Completed
+1438,39,2024-02-28,15.24,Auto-Debit,Completed
+1439,39,2024-03-29,14.9,Auto-Debit,Completed
+1440,39,2024-04-28,15.14,Auto-Debit,Completed
+1441,39,2024-05-27,14.73,Auto-Debit,Completed
+1442,39,2024-06-27,15.15,Auto-Debit,Completed
+1443,39,2024-07-29,15.04,Auto-Debit,Completed
+1444,39,2024-08-27,14.97,Auto-Debit,Completed
+1445,39,2024-09-27,14.84,Auto-Debit,Completed
+1446,39,2024-10-27,15.03,Auto-Debit,Completed
+1447,39,2024-11-28,14.72,Auto-Debit,Completed
+1448,39,2024-12-27,14.74,Auto-Debit,Failed
+1449,39,2025-01-28,14.89,Auto-Debit,Completed
+1450,39,2025-03-01,14.74,Auto-Debit,Completed
+1451,39,2025-03-29,14.9,Auto-Debit,Completed
+1452,39,2025-04-29,15.1,Auto-Debit,Completed
+1453,39,2025-05-27,15.07,Auto-Debit,Completed
+1454,39,2025-06-27,15.2,Auto-Debit,Completed
+1455,39,2025-07-28,15.19,Auto-Debit,Completed
+1456,39,2025-08-29,15.13,Auto-Debit,Completed
+1457,39,2025-09-27,14.94,Auto-Debit,Completed
+1458,39,2025-10-29,14.77,Auto-Debit,Completed
+1459,39,2025-11-27,14.89,Auto-Debit,Completed
+1460,39,2025-12-28,15.29,Auto-Debit,Completed
+1461,39,2026-01-29,14.75,Auto-Debit,Completed
+1462,39,2026-02-28,14.75,Auto-Debit,Completed
+1463,39,2026-03-29,15.28,Auto-Debit,Completed
+1464,39,2026-04-27,15.07,Auto-Debit,Failed
+1465,39,2026-05-28,15.22,Auto-Debit,Completed
+1466,39,2026-06-27,15.28,Auto-Debit,Completed
+1467,40,2023-09-09,46.7,Auto-Debit,Completed
+1468,40,2023-10-09,45.47,Auto-Debit,Completed
+1469,40,2023-11-11,46.63,Auto-Debit,Completed
+1470,40,2023-12-11,44.9,Auto-Debit,Completed
+1471,40,2024-01-09,46.14,Auto-Debit,Completed
+1472,40,2024-02-09,45.18,Auto-Debit,Completed
+1473,40,2024-03-10,46.3,Auto-Debit,Completed
+1474,40,2024-04-11,45.7,Auto-Debit,Completed
+1475,40,2024-05-09,46.55,Auto-Debit,Completed
+1476,40,2024-06-09,45.21,Auto-Debit,Completed
+1477,40,2024-07-11,46.56,Auto-Debit,Completed
+1478,40,2024-08-11,45.03,Auto-Debit,Completed
+1479,40,2024-09-09,46.56,Auto-Debit,Completed
+1480,40,2024-10-10,45.89,Auto-Debit,Completed
+1481,40,2024-11-11,46.49,Auto-Debit,Completed
+1482,40,2024-12-10,45.75,Auto-Debit,Failed
+1483,40,2025-01-09,45.08,Auto-Debit,Completed
+1484,40,2025-02-10,45.78,Auto-Debit,Completed
+1485,40,2025-03-11,46.02,Auto-Debit,Completed
+1486,41,2023-10-21,32.86,Auto-Debit,Completed
+1487,41,2023-11-21,33.32,Auto-Debit,Completed
+1488,41,2023-12-23,33.77,Auto-Debit,Completed
+1489,41,2024-01-23,33.45,Auto-Debit,Completed
+1490,41,2024-02-22,33.18,Auto-Debit,Completed
+1491,41,2024-03-23,33.6,Auto-Debit,Completed
+1492,41,2024-04-22,32.76,Auto-Debit,Completed
+1493,41,2024-05-22,33.1,Auto-Debit,Completed
+1494,41,2024-06-23,32.84,Auto-Debit,Completed
+1495,41,2024-07-22,33.47,Auto-Debit,Completed
+1496,41,2024-08-23,33.85,Auto-Debit,Completed
+1497,41,2024-09-22,32.96,Auto-Debit,Completed
+1498,41,2024-10-22,33.66,Auto-Debit,Completed
+1499,41,2024-11-21,33.5,Auto-Debit,Completed
+1500,41,2024-12-21,33.94,Auto-Debit,Completed
+1501,41,2025-01-22,32.86,Auto-Debit,Completed
+1502,41,2025-02-23,33.16,Auto-Debit,Completed
+1503,41,2025-03-21,32.7,Auto-Debit,Completed
+1504,41,2025-04-23,33.27,Auto-Debit,Failed
+1505,41,2025-05-22,33.77,Auto-Debit,Completed
+1506,41,2025-06-21,32.72,Auto-Debit,Completed
+1507,41,2025-07-23,33.49,Auto-Debit,Completed
+1508,41,2025-08-22,33.15,Auto-Debit,Completed
+1509,41,2025-09-21,33.38,Auto-Debit,Completed
+1510,41,2025-10-23,33.57,Auto-Debit,Completed
+1511,41,2025-11-22,32.87,Auto-Debit,Completed
+1512,41,2025-12-22,33.64,Auto-Debit,Completed
+1513,41,2026-01-21,33.05,Auto-Debit,Completed
+1514,41,2026-02-21,32.68,Auto-Debit,Completed
+1515,41,2026-03-21,32.66,Auto-Debit,Completed
+1516,41,2026-04-21,33.56,Auto-Debit,Completed
+1517,41,2026-05-23,33.17,Auto-Debit,Completed
+1518,41,2026-06-21,33.63,Auto-Debit,Completed
+1519,42,2023-09-18,21.44,Auto-Debit,Completed
+1520,42,2023-10-19,20.94,Auto-Debit,Completed
+1521,42,2023-11-20,20.72,Auto-Debit,Completed
+1522,42,2023-12-20,21.28,Auto-Debit,Completed
+1523,42,2024-01-20,20.7,Auto-Debit,Completed
+1524,42,2024-02-20,20.94,Auto-Debit,Completed
+1525,42,2024-03-19,20.8,Auto-Debit,Completed
+1526,42,2024-04-19,20.64,Auto-Debit,Completed
+1527,42,2024-05-20,20.82,Auto-Debit,Completed
+1528,42,2024-06-18,21.1,Auto-Debit,Completed
+1529,42,2024-07-20,20.89,Auto-Debit,Completed
+1530,42,2024-08-19,20.91,Auto-Debit,Completed
+1531,42,2024-09-18,21,Auto-Debit,Completed
+1532,42,2024-10-19,21.07,Auto-Debit,Completed
+1533,42,2024-11-19,20.95,Auto-Debit,Completed
+1534,42,2024-12-18,20.98,Auto-Debit,Completed
+1535,42,2025-01-20,21.21,Auto-Debit,Completed
+1536,42,2025-02-20,20.92,Auto-Debit,Completed
+1537,42,2025-03-18,21,Auto-Debit,Completed
+1538,42,2025-04-20,21.13,Auto-Debit,Completed
+1539,42,2025-05-18,20.94,Auto-Debit,Completed
+1540,42,2025-06-20,21.12,Auto-Debit,Completed
+1541,42,2025-07-20,21.12,Auto-Debit,Completed
+1542,42,2025-08-19,20.9,Auto-Debit,Completed
+1543,42,2025-09-19,21.04,Auto-Debit,Completed
+1544,42,2025-10-20,20.76,Auto-Debit,Completed
+1545,42,2025-11-19,20.79,Auto-Debit,Completed
+1546,42,2025-12-20,21.12,Auto-Debit,Completed
+1547,42,2026-01-19,20.7,Auto-Debit,Completed
+1548,42,2026-02-18,20.91,Auto-Debit,Completed
+1549,42,2026-03-20,20.85,Auto-Debit,Completed
+1550,42,2026-04-20,21.09,Auto-Debit,Completed
+1551,42,2026-05-20,21.34,Auto-Debit,Completed
+1552,42,2026-06-20,20.69,Auto-Debit,Completed
+1553,42,2026-07-20,20.69,Auto-Debit,Pending
+1554,43,2023-11-18,15.04,Auto-Debit,Completed
+1555,43,2023-12-17,15.07,Auto-Debit,Completed
+1556,43,2024-01-19,14.94,Auto-Debit,Completed
+1557,43,2024-02-19,15.12,Auto-Debit,Completed
+1558,43,2024-03-19,15.25,Auto-Debit,Completed
+1559,43,2024-04-18,14.84,Auto-Debit,Completed
+1560,43,2024-05-17,15.13,Auto-Debit,Completed
+1561,43,2024-06-17,15.03,Auto-Debit,Completed
+1562,43,2024-07-19,15.25,Auto-Debit,Completed
+1563,43,2024-08-18,14.95,Auto-Debit,Completed
+1564,43,2024-09-17,15.12,Auto-Debit,Completed
+1565,43,2024-10-18,14.71,Auto-Debit,Completed
+1566,43,2024-11-19,15.1,Auto-Debit,Failed
+1567,44,2023-10-12,34.67,Bank Transfer,Completed
+1568,44,2023-11-13,35.62,Bank Transfer,Completed
+1569,44,2023-12-13,35.24,Bank Transfer,Completed
+1570,44,2024-01-13,35.63,Bank Transfer,Completed
+1571,44,2024-02-12,35.27,Bank Transfer,Completed
+1572,44,2024-03-12,35.16,Bank Transfer,Completed
+1573,44,2024-04-12,35.4,Bank Transfer,Completed
+1574,44,2024-05-14,35.93,Bank Transfer,Completed
+1575,44,2024-06-13,35.67,Bank Transfer,Completed
+1576,44,2024-07-14,35.7,Bank Transfer,Completed
+1577,44,2024-08-12,34.94,Bank Transfer,Completed
+1578,44,2024-09-12,36.04,Bank Transfer,Completed
+1579,44,2024-10-14,35.44,Bank Transfer,Completed
+1580,44,2024-11-14,35.42,Bank Transfer,Completed
+1581,44,2024-12-13,35.57,Bank Transfer,Completed
+1582,44,2025-01-12,35.3,Bank Transfer,Completed
+1583,44,2025-02-12,35.6,Bank Transfer,Completed
+1584,44,2025-03-12,34.86,Bank Transfer,Completed
+1585,44,2025-04-12,34.81,Bank Transfer,Completed
+1586,44,2025-05-14,35.56,Bank Transfer,Completed
+1587,44,2025-06-12,35.14,Bank Transfer,Completed
+1588,44,2025-07-12,35.43,Bank Transfer,Completed
+1589,44,2025-08-12,35.79,Bank Transfer,Completed
+1590,44,2025-09-13,35.18,Bank Transfer,Completed
+1591,44,2025-10-14,35.73,Bank Transfer,Completed
+1592,44,2025-11-13,35.56,Bank Transfer,Completed
+1593,44,2025-12-13,34.68,Bank Transfer,Completed
+1594,44,2026-01-12,35.63,Bank Transfer,Completed
+1595,44,2026-02-12,35.84,Bank Transfer,Completed
+1596,44,2026-03-14,35.44,Bank Transfer,Completed
+1597,44,2026-04-14,35.12,Bank Transfer,Completed
+1598,44,2026-05-14,35.44,Bank Transfer,Completed
+1599,44,2026-06-12,34.81,Bank Transfer,Completed
+1600,44,2026-07-12,35.85,Bank Transfer,Completed
+1601,45,2023-12-12,29.93,Check,Completed
+1602,45,2024-01-13,29.87,Check,Completed
+1603,45,2024-02-13,29.09,Check,Completed
+1604,45,2024-03-11,29.02,Check,Completed
+1605,45,2024-04-11,29.41,Check,Completed
+1606,45,2024-05-11,29.83,Check,Completed
+1607,45,2024-06-12,28.94,Check,Completed
+1608,45,2024-07-12,29.42,Check,Completed
+1609,45,2024-08-12,29.11,Check,Completed
+1610,45,2024-09-12,29.97,Check,Completed
+1611,45,2024-10-12,29.87,Check,Completed
+1612,45,2024-11-13,29.46,Check,Completed
+1613,45,2024-12-11,29.28,Check,Completed
+1614,45,2025-01-11,29.59,Check,Completed
+1615,45,2025-02-12,29.44,Check,Completed
+1616,45,2025-03-12,29.11,Check,Completed
+1617,45,2025-04-11,29.89,Check,Completed
+1618,45,2025-05-13,29.42,Check,Failed
+1619,45,2025-06-13,29.65,Check,Completed
+1620,45,2025-07-12,29.32,Check,Completed
+1621,45,2025-08-11,28.83,Check,Completed
+1622,45,2025-09-13,29.67,Check,Failed
+1623,45,2025-10-13,29.4,Check,Completed
+1624,45,2025-11-12,29,Check,Completed
+1625,45,2025-12-12,29.08,Check,Completed
+1626,45,2026-01-11,29.76,Check,Completed
+1627,45,2026-02-11,29.28,Check,Failed
+1628,45,2026-03-13,28.83,Check,Completed
+1629,45,2026-04-12,29.69,Check,Completed
+1630,45,2026-05-13,29.29,Check,Completed
+1631,45,2026-06-12,28.84,Check,Completed
+1632,45,2026-07-11,29.92,Check,Completed
+1633,46,2024-01-24,15.23,Bank Transfer,Completed
+1634,46,2024-02-24,15.24,Bank Transfer,Completed
+1635,46,2024-03-24,15.22,Bank Transfer,Completed
+1636,46,2024-04-26,14.9,Bank Transfer,Completed
+1637,46,2024-05-26,15.25,Bank Transfer,Completed
+1638,46,2024-06-26,14.72,Bank Transfer,Completed
+1639,46,2024-07-24,14.76,Bank Transfer,Completed
+1640,46,2024-08-24,14.73,Bank Transfer,Completed
+1641,46,2024-09-25,14.73,Bank Transfer,Completed
+1642,46,2024-10-25,15.18,Bank Transfer,Completed
+1643,46,2024-11-24,14.96,Bank Transfer,Completed
+1644,46,2024-12-24,14.79,Bank Transfer,Completed
+1645,46,2025-01-26,14.86,Bank Transfer,Completed
+1646,46,2025-02-25,14.95,Bank Transfer,Completed
+1647,46,2025-03-24,15.05,Bank Transfer,Completed
+1648,46,2025-04-26,14.77,Bank Transfer,Completed
+1649,46,2025-05-25,14.88,Bank Transfer,Completed
+1650,46,2025-06-25,14.92,Bank Transfer,Completed
+1651,46,2025-07-25,14.92,Bank Transfer,Completed
+1652,46,2025-08-25,15.29,Bank Transfer,Completed
+1653,46,2025-09-25,15,Bank Transfer,Completed
+1654,46,2025-10-24,15.11,Bank Transfer,Completed
+1655,46,2025-11-26,15.07,Bank Transfer,Completed
+1656,46,2025-12-24,14.86,Bank Transfer,Completed
+1657,46,2026-01-26,15.02,Bank Transfer,Completed
+1658,46,2026-02-25,14.74,Bank Transfer,Completed
+1659,46,2026-03-24,15.26,Bank Transfer,Completed
+1660,46,2026-04-24,15.13,Bank Transfer,Completed
+1661,46,2026-05-24,14.88,Bank Transfer,Completed
+1662,46,2026-06-24,15.09,Bank Transfer,Completed
+1663,47,2023-12-01,28.17,Auto-Debit,Completed
+1664,47,2023-12-30,28.47,Auto-Debit,Completed
+1665,47,2024-01-31,28.51,Auto-Debit,Completed
+1666,47,2024-02-29,27.99,Auto-Debit,Completed
+1667,47,2024-03-31,28.08,Auto-Debit,Completed
+1668,47,2024-04-30,28.62,Auto-Debit,Completed
+1669,47,2024-05-30,27.75,Auto-Debit,Completed
+1670,47,2024-07-01,28.29,Auto-Debit,Completed
+1671,47,2024-07-29,28.5,Auto-Debit,Completed
+1672,47,2024-08-30,28.08,Auto-Debit,Completed
+1673,47,2024-09-30,28.05,Auto-Debit,Completed
+1674,47,2024-10-29,27.86,Auto-Debit,Completed
+1675,47,2024-11-30,27.78,Auto-Debit,Completed
+1676,47,2024-12-30,28.6,Auto-Debit,Failed
+1677,47,2025-01-30,28.41,Auto-Debit,Completed
+1678,47,2025-03-02,28.17,Auto-Debit,Completed
+1679,47,2025-03-31,27.98,Auto-Debit,Completed
+1680,47,2025-05-01,28,Auto-Debit,Completed
+1681,47,2025-05-31,27.76,Auto-Debit,Completed
+1682,47,2025-07-01,27.6,Auto-Debit,Completed
+1683,47,2025-07-31,28.57,Auto-Debit,Completed
+1684,47,2025-08-30,27.9,Auto-Debit,Completed
+1685,47,2025-10-01,28.07,Auto-Debit,Completed
+1686,47,2025-10-29,27.76,Auto-Debit,Completed
+1687,47,2025-11-29,28.67,Auto-Debit,Completed
+1688,47,2025-12-29,28.35,Auto-Debit,Completed
+1689,47,2026-01-29,27.96,Auto-Debit,Completed
+1690,47,2026-03-01,28.3,Auto-Debit,Completed
+1691,47,2026-03-31,28.41,Auto-Debit,Completed
+1692,47,2026-05-01,28.41,Auto-Debit,Completed
+1693,47,2026-05-30,28.54,Auto-Debit,Completed
+1694,47,2026-07-01,27.73,Auto-Debit,Completed
+1695,48,2023-12-31,14.95,Check,Completed
+1696,48,2024-01-29,15.12,Check,Completed
+1697,48,2024-02-29,15.23,Check,Completed
+1698,48,2024-03-30,15.07,Check,Completed
+1699,48,2024-05-01,15.04,Check,Completed
+1700,48,2024-05-30,14.93,Check,Completed
+1701,48,2024-06-29,15.26,Check,Failed
+1702,48,2024-07-29,14.87,Check,Completed
+1703,48,2024-08-30,14.81,Check,Failed
+1704,49,2024-01-22,40.46,Bank Transfer,Completed
+1705,49,2024-02-22,41.05,Bank Transfer,Completed
+1706,49,2024-03-20,40.19,Bank Transfer,Completed
+1707,49,2024-04-22,40.18,Bank Transfer,Completed
+1708,49,2024-05-22,41.26,Bank Transfer,Completed
+1709,49,2024-06-21,40.78,Bank Transfer,Completed
+1710,49,2024-07-21,40.74,Bank Transfer,Completed
+1711,49,2024-08-20,41.11,Bank Transfer,Completed
+1712,49,2024-09-22,39.89,Bank Transfer,Completed
+1713,49,2024-10-22,40.17,Bank Transfer,Completed
+1714,49,2024-11-20,40.23,Bank Transfer,Completed
+1715,49,2024-12-22,40.59,Bank Transfer,Completed
+1716,49,2025-01-20,39.88,Bank Transfer,Completed
+1717,49,2025-02-21,41.22,Bank Transfer,Completed
+1718,49,2025-03-20,40.98,Bank Transfer,Completed
+1719,49,2025-04-22,40.41,Bank Transfer,Completed
+1720,49,2025-05-20,40.24,Bank Transfer,Completed
+1721,49,2025-06-20,40.48,Bank Transfer,Completed
+1722,49,2025-07-22,40.51,Bank Transfer,Completed
+1723,49,2025-08-22,41.27,Bank Transfer,Failed
+1724,50,2024-02-09,151.98,Bank Transfer,Completed
+1725,50,2024-03-09,150.16,Bank Transfer,Completed
+1726,50,2024-04-09,153.39,Bank Transfer,Completed
+1727,50,2024-05-09,155.52,Bank Transfer,Completed
+1728,50,2024-06-10,151.85,Bank Transfer,Completed
+1729,50,2024-07-09,150.04,Bank Transfer,Completed
+1730,50,2024-08-08,154.43,Bank Transfer,Completed
+1731,50,2024-09-08,150.63,Bank Transfer,Completed
+1732,50,2024-10-08,154.58,Bank Transfer,Completed
+1733,50,2024-11-08,153.57,Bank Transfer,Completed
+1734,50,2024-12-09,151.52,Bank Transfer,Completed
+1735,50,2025-01-09,151.94,Bank Transfer,Completed
+1736,50,2025-02-10,153.07,Bank Transfer,Completed
+1737,50,2025-03-08,155.03,Bank Transfer,Completed
+1738,50,2025-04-10,153.9,Bank Transfer,Completed
+1739,50,2025-05-08,152.18,Bank Transfer,Completed
+1740,50,2025-06-09,153.78,Bank Transfer,Completed
+1741,50,2025-07-08,151.28,Bank Transfer,Completed
+1742,50,2025-08-10,153.97,Bank Transfer,Completed
+1743,50,2025-09-09,150.41,Bank Transfer,Completed
+1744,50,2025-10-08,149.95,Bank Transfer,Completed
+1745,50,2025-11-10,150.25,Bank Transfer,Completed
+1746,50,2025-12-10,150.72,Bank Transfer,Completed
+1747,50,2026-01-08,150.46,Bank Transfer,Completed
+1748,50,2026-02-10,154.03,Bank Transfer,Completed
+1749,50,2026-03-09,151.78,Bank Transfer,Completed
+1750,50,2026-04-08,151.77,Bank Transfer,Completed
+1751,50,2026-05-10,153.9,Bank Transfer,Completed
+1752,50,2026-06-09,150.84,Bank Transfer,Completed
+1753,50,2026-07-10,155.05,Bank Transfer,Completed
+1754,51,2024-02-01,73.78,Auto-Debit,Completed
+1755,51,2024-03-02,74.78,Auto-Debit,Completed
+1756,51,2024-03-31,74.94,Auto-Debit,Completed
+1757,51,2024-05-02,74.13,Auto-Debit,Completed
+1758,51,2024-06-02,73.09,Auto-Debit,Completed
+1759,51,2024-06-30,75.36,Auto-Debit,Completed
+1760,51,2024-07-31,74.74,Auto-Debit,Completed
+1761,51,2024-09-01,73.76,Auto-Debit,Completed
+1762,51,2024-09-30,75.12,Auto-Debit,Completed
+1763,51,2024-11-01,74.04,Auto-Debit,Completed
+1764,51,2024-12-02,74.7,Auto-Debit,Completed
+1765,51,2025-01-01,75.36,Auto-Debit,Completed
+1766,51,2025-02-02,73.56,Auto-Debit,Completed
+1767,51,2025-03-02,75.6,Auto-Debit,Completed
+1768,51,2025-03-31,74.86,Auto-Debit,Completed
+1769,51,2025-05-01,74.12,Auto-Debit,Completed
+1770,51,2025-06-02,73.04,Auto-Debit,Completed
+1771,51,2025-07-01,73.61,Auto-Debit,Completed
+1772,51,2025-08-01,73.55,Auto-Debit,Completed
+1773,51,2025-09-01,73.79,Auto-Debit,Completed
+1774,51,2025-10-01,73.99,Auto-Debit,Completed
+1775,51,2025-11-01,74.26,Auto-Debit,Completed
+1776,51,2025-11-30,74.73,Auto-Debit,Completed
+1777,51,2026-01-01,74.22,Auto-Debit,Completed
+1778,51,2026-01-31,73.88,Auto-Debit,Completed
+1779,51,2026-02-28,74.36,Auto-Debit,Completed
+1780,51,2026-03-31,74.82,Auto-Debit,Completed
+1781,51,2026-05-01,73.22,Auto-Debit,Completed
+1782,51,2026-06-01,73.55,Auto-Debit,Completed
+1783,51,2026-07-01,75.04,Auto-Debit,Completed
+1784,52,2024-02-10,50.08,Auto-Debit,Completed
+1785,52,2024-03-10,49.6,Auto-Debit,Completed
+1786,52,2024-04-10,49.69,Auto-Debit,Completed
+1787,52,2024-05-11,49.19,Auto-Debit,Completed
+1788,52,2024-06-11,48.46,Auto-Debit,Completed
+1789,52,2024-07-10,49.67,Auto-Debit,Completed
+1790,52,2024-08-11,48.38,Auto-Debit,Completed
+1791,52,2024-09-11,49.52,Auto-Debit,Completed
+1792,52,2024-10-09,50.2,Auto-Debit,Completed
+1793,53,2024-04-04,84.51,Bank Transfer,Completed
+1794,53,2024-05-04,85.21,Bank Transfer,Completed
+1795,53,2024-06-05,86.27,Bank Transfer,Completed
+1796,53,2024-07-05,83.56,Bank Transfer,Completed
+1797,53,2024-08-06,83.82,Bank Transfer,Completed
+1798,53,2024-09-04,83.97,Bank Transfer,Failed
+1799,54,2024-03-30,14.96,Credit Card,Completed
+1800,54,2024-04-28,15.03,Credit Card,Completed
+1801,54,2024-05-29,14.88,Credit Card,Completed
+1802,54,2024-06-28,15.04,Credit Card,Completed
+1803,54,2024-07-29,14.76,Credit Card,Completed
+1804,54,2024-08-28,15.01,Credit Card,Completed
+1805,54,2024-09-29,15.08,Credit Card,Completed
+1806,54,2024-10-29,15.18,Credit Card,Completed
+1807,54,2024-11-28,15.15,Credit Card,Completed
+1808,54,2024-12-28,15.22,Credit Card,Completed
+1809,54,2025-01-30,14.91,Credit Card,Completed
+1810,54,2025-02-28,15.22,Credit Card,Completed
+1811,54,2025-03-30,14.76,Credit Card,Completed
+1812,54,2025-04-30,14.79,Credit Card,Completed
+1813,54,2025-05-29,15.24,Credit Card,Completed
+1814,54,2025-06-28,15.27,Credit Card,Completed
+1815,54,2025-07-28,14.95,Credit Card,Completed
+1816,54,2025-08-29,14.91,Credit Card,Completed
+1817,54,2025-09-30,14.78,Credit Card,Completed
+1818,54,2025-10-29,15.28,Credit Card,Completed
+1819,54,2025-11-29,14.73,Credit Card,Completed
+1820,54,2025-12-28,14.95,Credit Card,Completed
+1821,54,2026-01-28,15.1,Credit Card,Completed
+1822,54,2026-02-28,14.81,Credit Card,Completed
+1823,54,2026-03-28,15.03,Credit Card,Completed
+1824,54,2026-04-30,14.78,Credit Card,Completed
+1825,54,2026-05-28,14.71,Credit Card,Completed
+1826,54,2026-06-30,14.77,Credit Card,Completed
+1827,55,2024-05-16,15.25,Credit Card,Completed
+1828,55,2024-06-17,14.82,Credit Card,Completed
+1829,55,2024-07-17,15.13,Credit Card,Completed
+1830,55,2024-08-16,15.01,Credit Card,Completed
+1831,55,2024-09-18,15.03,Credit Card,Completed
+1832,55,2024-10-17,14.81,Credit Card,Completed
+1833,55,2024-11-18,15.18,Credit Card,Completed
+1834,55,2024-12-17,14.77,Credit Card,Completed
+1835,55,2025-01-18,14.76,Credit Card,Completed
+1836,55,2025-02-16,14.84,Credit Card,Completed
+1837,55,2025-03-16,15.24,Credit Card,Completed
+1838,55,2025-04-16,15.07,Credit Card,Completed
+1839,55,2025-05-16,14.84,Credit Card,Completed
+1840,55,2025-06-16,14.73,Credit Card,Completed
+1841,55,2025-07-18,14.9,Credit Card,Completed
+1842,55,2025-08-17,14.73,Credit Card,Completed
+1843,55,2025-09-18,14.78,Credit Card,Completed
+1844,55,2025-10-18,15.2,Credit Card,Completed
+1845,55,2025-11-16,14.76,Credit Card,Completed
+1846,55,2025-12-18,14.8,Credit Card,Completed
+1847,55,2026-01-16,14.93,Credit Card,Completed
+1848,55,2026-02-17,14.84,Credit Card,Completed
+1849,55,2026-03-16,14.86,Credit Card,Completed
+1850,55,2026-04-17,15.14,Credit Card,Completed
+1851,55,2026-05-18,14.88,Credit Card,Completed
+1852,55,2026-06-17,15.12,Credit Card,Completed
+1853,55,2026-07-17,15.2,Credit Card,Completed
+1854,56,2024-05-10,14.74,Auto-Debit,Completed
+1855,56,2024-06-10,14.89,Auto-Debit,Completed
+1856,56,2024-07-10,15.22,Auto-Debit,Completed
+1857,56,2024-08-09,15.06,Auto-Debit,Completed
+1858,56,2024-09-11,15.21,Auto-Debit,Completed
+1859,56,2024-10-11,15.22,Auto-Debit,Completed
+1860,56,2024-11-11,15.1,Auto-Debit,Completed
+1861,57,2024-06-03,19.65,Check,Completed
+1862,57,2024-07-03,20.16,Check,Failed
+1863,57,2024-08-04,19.83,Check,Completed
+1864,57,2024-09-04,19.69,Check,Completed
+1865,57,2024-10-03,19.78,Check,Completed
+1866,57,2024-11-05,19.62,Check,Completed
+1867,57,2024-12-03,19.8,Check,Completed
+1868,57,2025-01-03,19.62,Check,Completed
+1869,57,2025-02-03,20.03,Check,Completed
+1870,57,2025-03-03,19.93,Check,Completed
+1871,57,2025-04-03,20.03,Check,Completed
+1872,57,2025-05-05,19.75,Check,Completed
+1873,57,2025-06-04,19.88,Check,Completed
+1874,57,2025-07-05,20.14,Check,Failed
+1875,58,2024-05-23,60.94,Auto-Debit,Completed
+1876,58,2024-06-23,62.81,Auto-Debit,Completed
+1877,58,2024-07-21,61.68,Auto-Debit,Completed
+1878,58,2024-08-23,60.88,Auto-Debit,Completed
+1879,58,2024-09-23,61.53,Auto-Debit,Completed
+1880,58,2024-10-22,62.1,Auto-Debit,Completed
+1881,58,2024-11-22,61.76,Auto-Debit,Completed
+1882,58,2024-12-22,62.86,Auto-Debit,Completed
+1883,58,2025-01-21,61.75,Auto-Debit,Completed
+1884,58,2025-02-23,61.36,Auto-Debit,Completed
+1885,58,2025-03-23,61.8,Auto-Debit,Completed
+1886,58,2025-04-21,62.36,Auto-Debit,Completed
+1887,58,2025-05-22,62.33,Auto-Debit,Completed
+1888,58,2025-06-23,61.09,Auto-Debit,Completed
+1889,58,2025-07-21,60.72,Auto-Debit,Completed
+1890,58,2025-08-22,62.62,Auto-Debit,Completed
+1891,58,2025-09-23,61.83,Auto-Debit,Completed
+1892,58,2025-10-21,60.54,Auto-Debit,Completed
+1893,58,2025-11-21,60.86,Auto-Debit,Completed
+1894,58,2025-12-22,62.09,Auto-Debit,Completed
+1895,58,2026-01-22,61.08,Auto-Debit,Failed
+1896,58,2026-02-22,61.51,Auto-Debit,Completed
+1897,58,2026-03-21,61.92,Auto-Debit,Completed
+1898,58,2026-04-21,62.65,Auto-Debit,Completed
+1899,58,2026-05-23,61.4,Auto-Debit,Completed
+1900,58,2026-06-21,62.25,Auto-Debit,Completed
+1901,59,2024-06-11,14.84,Auto-Debit,Completed
+1902,59,2024-07-10,14.75,Auto-Debit,Completed
+1903,59,2024-08-11,15.2,Auto-Debit,Completed
+1904,59,2024-09-12,15.13,Auto-Debit,Completed
+1905,59,2024-10-12,15.2,Auto-Debit,Completed
+1906,59,2024-11-12,15.28,Auto-Debit,Completed
+1907,59,2024-12-11,15.11,Auto-Debit,Completed
+1908,59,2025-01-10,15.16,Auto-Debit,Completed
+1909,59,2025-02-10,15.17,Auto-Debit,Completed
+1910,59,2025-03-10,14.88,Auto-Debit,Completed
+1911,59,2025-04-10,15.05,Auto-Debit,Completed
+1912,59,2025-05-12,15.27,Auto-Debit,Completed
+1913,59,2025-06-11,14.8,Auto-Debit,Completed
+1914,59,2025-07-12,14.89,Auto-Debit,Completed
+1915,59,2025-08-11,15,Auto-Debit,Completed
+1916,59,2025-09-12,15.04,Auto-Debit,Completed
+1917,59,2025-10-11,14.91,Auto-Debit,Completed
+1918,59,2025-11-12,14.86,Auto-Debit,Completed
+1919,59,2025-12-11,15.29,Auto-Debit,Completed
+1920,59,2026-01-12,14.74,Auto-Debit,Completed
+1921,59,2026-02-11,15.19,Auto-Debit,Completed
+1922,59,2026-03-11,15.07,Auto-Debit,Completed
+1923,59,2026-04-10,14.92,Auto-Debit,Completed
+1924,59,2026-05-11,15.18,Auto-Debit,Completed
+1925,59,2026-06-10,15.2,Auto-Debit,Completed
+1926,59,2026-07-12,15.16,Auto-Debit,Completed
+1927,60,2024-06-23,15.25,Credit Card,Completed
+1928,60,2024-07-22,14.9,Credit Card,Completed
+1929,60,2024-08-22,14.9,Credit Card,Completed
+1930,60,2024-09-22,15,Credit Card,Completed
+1931,60,2024-10-22,14.91,Credit Card,Completed
+1932,60,2024-11-24,15.07,Credit Card,Completed
+1933,60,2024-12-23,14.83,Credit Card,Failed
+1934,60,2025-01-22,14.92,Credit Card,Completed
+1935,60,2025-02-22,14.71,Credit Card,Completed
+1936,60,2025-03-23,15.08,Credit Card,Completed
+1937,60,2025-04-23,15.27,Credit Card,Completed
+1938,60,2025-05-23,15.2,Credit Card,Completed
+1939,60,2025-06-24,15.17,Credit Card,Completed
+1940,60,2025-07-24,15.24,Credit Card,Completed
+1941,60,2025-08-22,14.7,Credit Card,Completed
+1942,60,2025-09-23,14.95,Credit Card,Completed
+1943,60,2025-10-23,15.02,Credit Card,Completed
+1944,60,2025-11-24,14.92,Credit Card,Completed
+1945,60,2025-12-23,14.94,Credit Card,Failed
+1946,60,2026-01-23,15.1,Credit Card,Completed
+1947,60,2026-02-22,15.26,Credit Card,Completed
+1948,60,2026-03-23,15.17,Credit Card,Completed
+1949,60,2026-04-23,14.73,Credit Card,Completed
+1950,60,2026-05-23,14.88,Credit Card,Completed
+1951,60,2026-06-22,14.73,Credit Card,Completed
+1952,61,2024-05-26,16.28,Credit Card,Completed
+1953,61,2024-06-27,16.75,Credit Card,Completed
+1954,61,2024-07-27,16.48,Credit Card,Completed
+1955,61,2024-08-28,16.72,Credit Card,Completed
+1956,61,2024-09-26,16.69,Credit Card,Completed
+1957,61,2024-10-28,16.51,Credit Card,Completed
+1958,61,2024-11-26,16.71,Credit Card,Completed
+1959,61,2024-12-26,16.86,Credit Card,Completed
+1960,61,2025-01-27,16.32,Credit Card,Completed
+1961,61,2025-02-27,16.73,Credit Card,Completed
+1962,61,2025-03-28,16.31,Credit Card,Completed
+1963,61,2025-04-28,16.5,Credit Card,Completed
+1964,61,2025-05-28,16.7,Credit Card,Completed
+1965,61,2025-06-28,16.82,Credit Card,Completed
+1966,61,2025-07-27,16.52,Credit Card,Completed
+1967,61,2025-08-26,16.69,Credit Card,Completed
+1968,61,2025-09-28,16.84,Credit Card,Completed
+1969,61,2025-10-27,16.56,Credit Card,Completed
+1970,61,2025-11-28,16.67,Credit Card,Completed
+1971,61,2025-12-28,16.75,Credit Card,Completed
+1972,61,2026-01-27,16.31,Credit Card,Completed
+1973,61,2026-02-27,16.62,Credit Card,Completed
+1974,61,2026-03-28,16.75,Credit Card,Completed
+1975,61,2026-04-27,16.44,Credit Card,Completed
+1976,61,2026-05-28,16.86,Credit Card,Completed
+1977,61,2026-06-26,16.61,Credit Card,Completed
+1978,62,2024-08-01,24,Auto-Debit,Completed
+1979,62,2024-09-02,23.58,Auto-Debit,Completed
+1980,62,2024-09-30,23.84,Auto-Debit,Completed
+1981,62,2024-11-01,23.72,Auto-Debit,Completed
+1982,62,2024-12-01,24.27,Auto-Debit,Completed
+1983,62,2025-01-01,23.69,Auto-Debit,Completed
+1984,62,2025-02-02,24.33,Auto-Debit,Completed
+1985,62,2025-03-02,24.15,Auto-Debit,Completed
+1986,62,2025-04-01,24.02,Auto-Debit,Completed
+1987,63,2024-06-24,14.71,Auto-Debit,Completed
+1988,63,2024-07-25,15.05,Auto-Debit,Completed
+1989,63,2024-08-24,14.7,Auto-Debit,Completed
+1990,63,2024-09-26,15.06,Auto-Debit,Completed
+1991,64,2024-07-07,38.83,Check,Completed
+1992,64,2024-08-05,38.81,Check,Completed
+1993,64,2024-09-05,38.59,Check,Completed
+1994,64,2024-10-07,38.06,Check,Completed
+1995,64,2024-11-05,38.4,Check,Completed
+1996,64,2024-12-05,37.95,Check,Completed
+1997,64,2025-01-07,38.12,Check,Completed
+1998,64,2025-02-06,38.34,Check,Completed
+1999,64,2025-03-07,38.21,Check,Completed
+2000,64,2025-04-05,37.84,Check,Completed
+2001,64,2025-05-06,38.75,Check,Completed
+2002,64,2025-06-06,38.4,Check,Completed
+2003,64,2025-07-06,38.59,Check,Completed
+2004,64,2025-08-07,37.77,Check,Failed
+2005,64,2025-09-07,38.81,Check,Completed
+2006,64,2025-10-05,37.82,Check,Completed
+2007,64,2025-11-06,38.49,Check,Completed
+2008,64,2025-12-06,37.71,Check,Completed
+2009,64,2026-01-07,38.08,Check,Completed
+2010,64,2026-02-06,38.91,Check,Completed
+2011,64,2026-03-05,37.72,Check,Completed
+2012,64,2026-04-07,38.25,Check,Completed
+2013,64,2026-05-07,38,Check,Completed
+2014,64,2026-06-05,38.24,Check,Completed
+2015,64,2026-07-05,37.84,Check,Pending
+2016,65,2024-07-21,152.86,Auto-Debit,Completed
+2017,65,2024-08-20,157.69,Auto-Debit,Completed
+2018,65,2024-09-21,156.97,Auto-Debit,Completed
+2019,65,2024-10-19,157.25,Auto-Debit,Completed
+2020,65,2024-11-20,156.66,Auto-Debit,Completed
+2021,65,2024-12-19,157.22,Auto-Debit,Completed
+2022,65,2025-01-21,154.34,Auto-Debit,Completed
+2023,65,2025-02-19,155.74,Auto-Debit,Completed
+2024,65,2025-03-19,152.92,Auto-Debit,Completed
+2025,65,2025-04-20,158.38,Auto-Debit,Completed
+2026,65,2025-05-19,153.05,Auto-Debit,Completed
+2027,65,2025-06-19,155.12,Auto-Debit,Completed
+2028,65,2025-07-20,158.98,Auto-Debit,Completed
+2029,65,2025-08-21,154.78,Auto-Debit,Completed
+2030,65,2025-09-19,154.74,Auto-Debit,Completed
+2031,65,2025-10-19,157.05,Auto-Debit,Completed
+2032,65,2025-11-20,158.56,Auto-Debit,Completed
+2033,65,2025-12-19,154.25,Auto-Debit,Completed
+2034,65,2026-01-20,158.25,Auto-Debit,Completed
+2035,65,2026-02-19,156.83,Auto-Debit,Completed
+2036,65,2026-03-19,156.16,Auto-Debit,Completed
+2037,65,2026-04-19,154.32,Auto-Debit,Completed
+2038,65,2026-05-20,154.32,Auto-Debit,Completed
+2039,65,2026-06-19,158.29,Auto-Debit,Completed
+2040,65,2026-07-19,158.81,Auto-Debit,Pending
+2041,66,2024-08-19,28.82,Auto-Debit,Completed
+2042,66,2024-09-21,28.81,Auto-Debit,Completed
+2043,66,2024-10-21,28.11,Auto-Debit,Completed
+2044,66,2024-11-21,27.78,Auto-Debit,Completed
+2045,66,2024-12-19,27.79,Auto-Debit,Completed
+2046,66,2025-01-19,28.45,Auto-Debit,Completed
+2047,66,2025-02-21,28.3,Auto-Debit,Completed
+2048,66,2025-03-19,28.73,Auto-Debit,Completed
+2049,66,2025-04-19,27.79,Auto-Debit,Completed
+2050,66,2025-05-20,28.37,Auto-Debit,Completed
+2051,66,2025-06-19,28.83,Auto-Debit,Completed
+2052,66,2025-07-20,27.96,Auto-Debit,Completed
+2053,66,2025-08-21,28.59,Auto-Debit,Completed
+2054,66,2025-09-20,27.99,Auto-Debit,Completed
+2055,66,2025-10-21,28.58,Auto-Debit,Completed
+2056,66,2025-11-19,28.13,Auto-Debit,Completed
+2057,66,2025-12-20,27.95,Auto-Debit,Completed
+2058,66,2026-01-19,28.43,Auto-Debit,Completed
+2059,66,2026-02-19,28.52,Auto-Debit,Completed
+2060,66,2026-03-20,28.72,Auto-Debit,Completed
+2061,66,2026-04-19,28.35,Auto-Debit,Completed
+2062,66,2026-05-20,28.75,Auto-Debit,Completed
+2063,66,2026-06-21,28.19,Auto-Debit,Failed
+2064,66,2026-07-19,28.62,Auto-Debit,Failed
+2065,67,2024-10-10,14.91,Auto-Debit,Completed
+2066,67,2024-11-09,14.85,Auto-Debit,Completed
+2067,67,2024-12-11,15.23,Auto-Debit,Completed
+2068,67,2025-01-09,14.99,Auto-Debit,Completed
+2069,67,2025-02-10,15.14,Auto-Debit,Failed
+2070,67,2025-03-09,15.24,Auto-Debit,Completed
+2071,67,2025-04-10,15.17,Auto-Debit,Completed
+2072,67,2025-05-09,14.86,Auto-Debit,Completed
+2073,67,2025-06-11,15.04,Auto-Debit,Completed
+2074,67,2025-07-09,14.98,Auto-Debit,Completed
+2075,67,2025-08-09,14.82,Auto-Debit,Completed
+2076,67,2025-09-11,15.2,Auto-Debit,Completed
+2077,67,2025-10-09,15.03,Auto-Debit,Completed
+2078,67,2025-11-10,14.82,Auto-Debit,Completed
+2079,67,2025-12-10,15.16,Auto-Debit,Completed
+2080,67,2026-01-09,14.87,Auto-Debit,Completed
+2081,67,2026-02-09,15.07,Auto-Debit,Completed
+2082,67,2026-03-11,15.17,Auto-Debit,Completed
+2083,67,2026-04-11,14.92,Auto-Debit,Completed
+2084,67,2026-05-10,15.18,Auto-Debit,Completed
+2085,67,2026-06-09,15.11,Auto-Debit,Completed
+2086,67,2026-07-11,14.88,Auto-Debit,Pending
+2087,68,2024-11-05,41.04,Auto-Debit,Completed
+2088,68,2024-12-03,41.26,Auto-Debit,Completed
+2089,68,2025-01-03,40.72,Auto-Debit,Completed
+2090,68,2025-02-03,40.85,Auto-Debit,Completed
+2091,68,2025-03-05,41.2,Auto-Debit,Completed
+2092,68,2025-04-03,40.79,Auto-Debit,Completed
+2093,68,2025-05-05,40.43,Auto-Debit,Failed
+2094,68,2025-06-04,41.09,Auto-Debit,Completed
+2095,68,2025-07-04,41.55,Auto-Debit,Completed
+2096,68,2025-08-04,40.77,Auto-Debit,Completed
+2097,68,2025-09-05,40.35,Auto-Debit,Completed
+2098,68,2025-10-04,40.97,Auto-Debit,Completed
+2099,68,2025-11-05,41.48,Auto-Debit,Completed
+2100,68,2025-12-04,41.58,Auto-Debit,Completed
+2101,68,2026-01-04,41.59,Auto-Debit,Completed
+2102,68,2026-02-05,41.16,Auto-Debit,Completed
+2103,68,2026-03-04,41.15,Auto-Debit,Completed
+2104,68,2026-04-04,40.37,Auto-Debit,Completed
+2105,68,2026-05-05,40.91,Auto-Debit,Completed
+2106,68,2026-06-03,41.15,Auto-Debit,Completed
+2107,68,2026-07-03,40.9,Auto-Debit,Completed
+2108,69,2024-10-27,60.93,Auto-Debit,Completed
+2109,69,2024-11-29,62.14,Auto-Debit,Completed
+2110,69,2024-12-28,61.18,Auto-Debit,Completed
+2111,69,2025-01-29,62.11,Auto-Debit,Completed
+2112,69,2025-03-01,61.31,Auto-Debit,Completed
+2113,69,2025-03-28,62.33,Auto-Debit,Completed
+2114,69,2025-04-29,61.32,Auto-Debit,Completed
+2115,69,2025-05-28,60.18,Auto-Debit,Completed
+2116,69,2025-06-29,60.5,Auto-Debit,Completed
+2117,69,2025-07-27,60.64,Auto-Debit,Completed
+2118,69,2025-08-27,61.61,Auto-Debit,Completed
+2119,69,2025-09-27,61.43,Auto-Debit,Completed
+2120,69,2025-10-29,62.13,Auto-Debit,Completed
+2121,69,2025-11-28,61.75,Auto-Debit,Completed
+2122,69,2025-12-28,60.29,Auto-Debit,Completed
+2123,69,2026-01-28,61.9,Auto-Debit,Completed
+2124,69,2026-02-28,60.14,Auto-Debit,Completed
+2125,69,2026-03-29,62.45,Auto-Debit,Failed
+2126,69,2026-04-29,61.15,Auto-Debit,Completed
+2127,69,2026-05-27,62.31,Auto-Debit,Completed
+2128,69,2026-06-27,61.44,Auto-Debit,Completed
+2129,70,2024-11-26,32.15,Auto-Debit,Completed
+2130,70,2024-12-24,31.23,Auto-Debit,Completed
+2131,70,2025-01-24,31.73,Auto-Debit,Completed
+2132,70,2025-02-26,31.91,Auto-Debit,Completed
+2133,70,2025-03-24,31.54,Auto-Debit,Completed
+2134,70,2025-04-25,31.86,Auto-Debit,Completed
+2135,70,2025-05-24,31.86,Auto-Debit,Completed
+2136,70,2025-06-24,31.36,Auto-Debit,Completed
+2137,70,2025-07-26,31.4,Auto-Debit,Completed
+2138,70,2025-08-25,32.13,Auto-Debit,Completed
+2139,70,2025-09-25,31.27,Auto-Debit,Completed
+2140,70,2025-10-25,31.23,Auto-Debit,Completed
+2141,70,2025-11-24,31.5,Auto-Debit,Completed
+2142,71,2024-12-24,187.62,Auto-Debit,Completed
+2143,71,2025-01-25,187.09,Auto-Debit,Completed
+2144,71,2025-02-25,183.36,Auto-Debit,Completed
+2145,71,2025-03-25,186.49,Auto-Debit,Completed
+2146,71,2025-04-26,181.21,Auto-Debit,Completed
+2147,71,2025-05-25,186.67,Auto-Debit,Completed
+2148,71,2025-06-26,183.97,Auto-Debit,Completed
+2149,71,2025-07-24,187.34,Auto-Debit,Completed
+2150,71,2025-08-26,185.07,Auto-Debit,Completed
+2151,71,2025-09-25,185.87,Auto-Debit,Completed
+2152,71,2025-10-25,187,Auto-Debit,Completed
+2153,71,2025-11-25,186.21,Auto-Debit,Failed
+2154,72,2025-01-18,23.98,Auto-Debit,Completed
+2155,72,2025-02-16,24.11,Auto-Debit,Completed
+2156,72,2025-03-17,23.63,Auto-Debit,Completed
+2157,72,2025-04-16,23.79,Auto-Debit,Completed
+2158,72,2025-05-17,23.57,Auto-Debit,Completed
+2159,72,2025-06-16,24.2,Auto-Debit,Completed
+2160,72,2025-07-17,24.04,Auto-Debit,Completed
+2161,72,2025-08-16,23.91,Auto-Debit,Completed
+2162,72,2025-09-17,23.96,Auto-Debit,Completed
+2163,72,2025-10-17,23.5,Auto-Debit,Completed
+2164,72,2025-11-16,24.27,Auto-Debit,Completed
+2165,72,2025-12-16,23.92,Auto-Debit,Completed
+2166,72,2026-01-17,24.19,Auto-Debit,Completed
+2167,72,2026-02-16,24.36,Auto-Debit,Completed
+2168,72,2026-03-17,23.86,Auto-Debit,Completed
+2169,72,2026-04-18,24.19,Auto-Debit,Completed
+2170,72,2026-05-17,23.89,Auto-Debit,Completed
+2171,72,2026-06-18,24.32,Auto-Debit,Completed
+2172,72,2026-07-18,23.45,Auto-Debit,Completed

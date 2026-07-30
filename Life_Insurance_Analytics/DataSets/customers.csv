@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,gender,street_address,city,state,zip_code,country,smoker,created_at
+1,Amanda,Riley,amanda.riley68@icloud.com,(361) 662-9204,1988-05-23,F,1684 Old Town Road,Corpus Christi,TX,78410,US,1,2022-01-03T22:36:04.408Z
+2,Jace,Ellis,jace.ellis11@icloud.com,(212) 564-7375,1996-07-14,M,5877 Polk Street,New York City,NY,10275,US,1,2022-01-25T10:43:40.923Z
+3,Linda,Garcia,linda.garcia11@live.com,(217) 989-2303,1985-12-12,F,3010 Sycamore Street,Springfield,IL,62711,US,0,2022-02-16T04:11:33.221Z
+4,Ryker,Arnold,ryker.arnold75@intel.com,(786) 616-3423,1974-06-13,M,4002 Depot Street,Hialeah,FL,33018,US,0,2022-03-10T02:33:38.482Z
+5,Arianna,Turner,arianna.turner40@gmail.com,(240) 687-7338,1963-01-26,F,1841 North Street,Silver Spring,MD,20910,US,0,2022-03-30T07:41:06.969Z
+6,Tina,Lopez,tina.lopez59@gmail.com,(573) 280-3801,1994-03-05,F,8428 West Street,Columbia,MO,65211,US,0,2022-04-22T09:50:11.949Z
+7,Rose,West,rose.west12@microsoft.com,(402) 675-3184,1969-08-21,F,3760 Spring Street,Lincoln,NE,68517,US,0,2022-05-14T17:26:22.911Z
+8,Chelsea,Hayes,chelsea.hayes56@gmail.com,(310) 735-1149,1972-02-26,F,8917 Virginia Street,Santa Monica,CA,90405,US,0,2022-06-06T05:38:18.486Z
+9,Terry,Lawson,terry.lawson59@gmail.com,(616) 825-9891,1964-05-11,M,9717 Vine Street,Grand Rapids,MI,49560,US,0,2022-06-26T05:55:18.718Z
+10,Gage,Rogers,gage.rogers53@icloud.com,(407) 267-7155,1984-07-03,M,7628 Front Street,Orlando,FL,32885,US,0,2022-07-19T14:22:07.022Z
+11,Jeremy,Alvarez,jeremy.alvarez94@icloud.com,(212) 649-4756,1964-03-02,M,7049 Texas Avenue,Brooklyn,NY,11247,US,0,2022-08-08T12:43:55.949Z
+12,Isaac,Spencer,isaac.spencer63@gmail.com,(317) 716-5385,2006-04-20,M,3364 Harbor Drive,Indianapolis,IN,46295,US,1,2022-09-01T08:12:57.976Z
+13,Brenda,Price,brenda.price16@gmail.com,(213) 904-4172,1999-05-07,F,4147 Poplar Street,Van Nuys,CA,91406,US,0,2022-09-23T19:44:33.417Z
+14,Madison,Perkins,madison.perkins50@gmail.com,(304) 605-8270,1973-12-17,F,9755 Lafayette Street,Huntington,WV,25726,US,0,2022-10-15T13:39:31.185Z
+15,Diane,Thompson,diane.thompson44@gmail.com,(804) 548-2905,1959-10-08,F,2127 Highland Avenue,Richmond,VA,23285,US,0,2022-11-05T01:48:25.688Z
+16,Elliott,Johnston,elliott.johnston36@yahoo.com,(702) 654-9401,2001-03-27,M,7027 Central Street,Henderson,NV,89012,US,0,2022-11-26T06:33:56.484Z
+17,Max,Collins,max.collins85@gmail.com,(510) 863-1456,1959-02-09,M,114 Oak Street,Oakland,CA,94627,US,0,2022-12-20T15:05:03.475Z
+18,Aria,Burke,aria.burke27@icloud.com,(941) 514-7423,1992-06-07,F,2532 Harding Street,Bradenton,FL,34205,US,0,2023-01-11T08:16:16.702Z
+19,Roger,Robinson,roger.robinson33@gmail.com,(682) 544-4756,2000-11-05,M,7125 Catherine Street,Fort Worth,TX,76129,US,0,2023-02-01T11:42:28.420Z
+20,Cole,Lynch,cole.lynch28@gmail.com,(304) 224-7882,1978-08-18,M,4901 Pennsylvania Avenue,Huntington,WV,25721,US,0,2023-02-23T18:17:56.010Z
+21,Hayden,Andrews,hayden.andrews96@me.com,(772) 277-7532,1980-05-11,M,6137 Charles Street,Port Saint Lucie,FL,34985,US,1,2023-03-17T02:41:28.238Z
+22,Roy,Mendoza,roy.mendoza75@aol.com,(602) 374-0022,1962-09-12,M,1132 Pacific Avenue,Glendale,AZ,85311,US,0,2023-04-06T22:35:41.046Z
+23,Naomi,Howell,naomi.howell46@hotmail.com,(901) 874-9373,1987-03-13,F,5540 Main Avenue,Memphis,TN,38181,US,0,2023-05-01T00:47:39.279Z
+24,Joyce,Baker,joyce.baker14@icloud.com,(303) 487-2859,1991-08-22,F,599 MLK Boulevard,Englewood,CO,80150,US,0,2023-05-22T21:04:52.788Z
+25,Doreen,Pierce,doreen.pierce96@icloud.com,(209) 592-6572,1994-12-13,F,5140 Atlantic Avenue,Modesto,CA,95354,US,1,2023-06-13T15:51:54.685Z
+26,Alyssa,Bennett,alyssa.bennett22@gmail.com,(218) 485-7406,1993-07-14,F,1679 Bridge Street,Duluth,MN,55805,US,0,2023-07-05T12:41:11.117Z
+27,Melissa,Grant,melissa.grant34@comcast.net,(646) 524-0512,1971-05-13,F,2273 Sunrise Avenue,New York City,NY,10155,US,0,2023-07-25T22:51:40.713Z
+28,Amber,Wilson,amber.wilson15@comcast.net,(502) 954-6454,1987-06-09,F,3507 Adams Street,Louisville,KY,40215,US,0,2023-08-17T21:05:08.715Z
+29,Maya,Le,maya.le37@live.com,(760) 729-4892,1984-06-13,F,2690 Canyon Road,Oceanside,CA,92056,US,0,2023-09-08T18:03:37.981Z
+30,Vincent,Griffin,vincent.griffin85@icloud.com,(915) 374-1195,1995-05-16,M,362 Second Street,El Paso,TX,79945,US,0,2023-09-30T22:13:26.196Z
+31,Mason,Williamson,mason.williamson40@lowes.com,(937) 854-4932,2002-01-14,M,2109 King Street,Dayton,OH,45470,US,0,2023-10-21T15:41:05.348Z
+32,Stacy,Li,stacy.li52@fastmail.com,(502) 916-9179,1997-03-07,F,7807 Riverside Drive,Louisville,KY,40280,US,0,2023-11-12T18:24:47.022Z
+33,Delilah,Burns,delilah.burns68@icloud.com,(513) 855-8117,1981-05-07,F,1357 Duke Street,Dayton,OH,45414,US,0,2023-12-05T12:49:15.753Z
+34,Philip,Hanson,philip.hanson36@gmail.com,(302) 397-7236,1965-02-07,M,250 Ocean Avenue,Wilmington,DE,19892,US,0,2023-12-27T13:04:34.465Z
+35,Sara,Sutton,sara.sutton76@gmail.com,(512) 376-7438,1974-05-03,F,6117 Wilson Avenue,Austin,TX,78789,US,1,2024-01-16T12:35:04.147Z
+36,Randy,Harvey,randy.harvey53@icloud.com,(321) 284-8462,1954-05-01,M,1887 Hillside Avenue,Palm Bay,FL,32909,US,0,2024-02-08T13:00:32.326Z
+37,Colton,Morgan,colton.morgan55@icloud.com,(304) 750-2819,1997-05-03,M,3788 Independence Avenue,Huntington,WV,25775,US,0,2024-03-02T07:02:29.411Z
+38,Samuel,Tran,samuel.tran10@icloud.com,(239) 554-9990,1976-03-18,M,9295 Grand Avenue,Fort Myers,FL,33906,US,0,2024-03-23T20:36:51.325Z
+39,Judith,Olson,judith.olson91@icloud.com,(516) 800-4962,1974-04-03,F,3975 Park Avenue,Jamaica,NY,11499,US,0,2024-04-15T08:10:49.179Z
+40,Lisa,Salazar,lisa.salazar25@phillips66.com,(402) 758-5991,1971-04-01,F,2983 Mill Road,Omaha,NE,68124,US,0,2024-05-05T05:11:13.566Z
+41,Sophia,Greene,sophia.greene34@icloud.com,(202) 628-7235,1983-09-24,F,1541 Veterans Drive,Washington,DC,20442,US,0,2024-05-27T11:28:54.380Z
+42,Alan,Oliver,alan.oliver54@gmail.com,(205) 528-5601,1980-07-02,M,8276 Third Street,Birmingham,AL,35290,US,0,2024-06-19T05:15:25.496Z
+43,Kathleen,Adams,kathleen.adams81@icloud.com,(850) 703-3984,1978-05-28,F,3220 Garden Street,Pensacola,FL,32595,US,0,2024-07-11T07:55:55.689Z
+44,Willow,Dixon,willow.dixon46@mastercard.com,(360) 573-3144,1996-03-20,F,2881 Roosevelt Avenue,Kent,WA,98042,US,0,2024-08-02T10:38:12.961Z
+45,Jasper,Hale,jasper.hale17@outlook.com,(305) 571-2092,1979-11-06,M,5866 Valley Road,Miami,FL,33111,US,0,2024-08-24T04:00:52.983Z
+46,Donna,Peters,donna.peters65@gmail.com,(810) 624-6178,1967-09-03,F,1414 Royal Street,Detroit,MI,48267,US,0,2024-09-14T08:05:03.581Z
+47,Courtney,Armstrong,courtney.armstrong61@yahoo.com,(205) 471-2298,1984-08-09,F,1004 Commerce Street,Birmingham,AL,35225,US,0,2024-10-07T12:36:45.508Z
+48,Preston,Brown,preston.brown73@icloud.com,(602) 618-7427,1999-03-02,M,2138 Orchard Street,Phoenix,AZ,85010,US,0,2024-10-30T01:03:42.286Z
+49,Chloe,Perry,chloe.perry71@icloud.com,(509) 715-1216,1970-01-02,F,9848 Fifth Street,Spokane,WA,99215,US,0,2024-11-18T18:45:26.311Z
+50,Hazel,King,hazel.king19@gmail.com,(415) 997-3143,1982-11-14,F,874 Sierra Drive,San Francisco,CA,94126,US,0,2024-12-11T21:08:10.146Z

@@ -1,0 +1,44 @@
+Q1. Why did you use AI to create the dashboard?
+
+Answer:
+I used AI to speed up the dashboard development process. It helped me generate realistic synthetic data, suggest suitable KPIs, and create the initial dashboard design. I then customized everything based on the actual database schema and business requirements.
+
+Q2. Did you share your company's production data with AI?
+Answer:
+No. I never shared any production or confidential data. I only shared the database schema, such as table names, column names, data types, and relationships. No customer information or business records were provided.
+
+Q3. Why did you use synthetic data instead of real data?
+Answer:
+Synthetic data lets us develop and test the dashboard without exposing sensitive customer information. Since it follows the same schema as the real database, we can later connect the dashboard to the production database without major changes.
+
+Q4. Is sharing the database schema a security risk?
+Answer:
+The database schema only describes how the data is organized; it doesn't contain actual customer or business data. Even so, organizations should follow their internal security policies because some companies consider schema information confidential.
+
+Q5. What information did you provide to the AI?
+Answer:
+I only shared:
+Table names
+Column names
+Data types
+Primary and foreign keys
+Table relationships
+I did not share any real customer records, financial data, or confidential business information.
+
+Q6. How will the dashboard work with the real database later?
+Answer:
+The synthetic data was created using the same schema as the production database. Once development is complete, we only need to connect the dashboard to the real MySQL database. The dashboard structure, KPIs, and visualizations will remain the same.
+
+Q7. What are the advantages of this approach?
+Answer:
+Keeps customer data secure.
+Speeds up dashboard development.
+Allows testing before production data is available.
+Reduces dependency on production systems.
+Makes deployment easier because the schema remains unchanged.
+Q8. Why didn't you wait for the real data?
+Answer:
+Waiting for production data would have delayed the project. Using the database schema with synthetic data allowed me to complete the dashboard in parallel, so it would be ready as soon as the real database became available.
+Q9. Question: Why did you use AI?
+Answer:
+I used AI as a development assistant to generate synthetic data and speed up dashboard design. I only shared the database schema, not any production or confidential data, so customer information remained secure.

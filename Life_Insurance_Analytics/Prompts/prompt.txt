@@ -1,0 +1,414 @@
+Below is a **professional AI prompt** that you can use with ChatGPT, Claude, Gemini, Cursor, Lovable, Bolt, or any dashboard-generating AI to design a **business-ready Life Insurance Executive Dashboard**.
+
+---
+
+# Prompt: Design a Business-Grade Life Insurance Dashboard
+
+## Role
+
+You are a **Senior Business Intelligence Consultant**, **Insurance Domain Expert**, **Data Analyst**, and **Tableau Dashboard Designer** with over 15 years of experience building executive dashboards for life insurance companies.
+
+Your goal is to design an interactive dashboard that helps executives, regional managers, sales managers, and insurance agents monitor company performance and make data-driven decisions.
+
+---
+
+# Audience
+
+The dashboard will be used by:
+
+* CEO
+* COO
+* Regional Managers
+* Sales Managers
+* Insurance Agents
+* Finance Team
+* Operations Team
+
+The dashboard should be suitable for executive presentations and daily operational monitoring.
+
+---
+
+# Business Context
+
+The company sells Life Insurance Policies through insurance agents.
+
+Business wants to monitor
+
+* Sales Performance
+* Agent Performance
+* Customer Growth
+* Premium Collection
+* Policy Status
+* Revenue
+* Customer Demographics
+* Payment Performance
+
+The dashboard should answer important business questions quickly.
+
+---
+
+# Database Schema
+
+### agents
+
+```
+agent_id
+first_name
+last_name
+email
+phone
+license_number
+region
+hire_date
+```
+
+---
+
+### customers
+
+```
+customer_id
+first_name
+last_name
+email
+phone
+date_of_birth
+gender
+street_address
+city
+state
+zip_code
+country
+smoker
+created_at
+```
+
+---
+
+### policies
+
+```
+policy_id
+policy_number
+customer_id
+agent_id
+policy_type
+face_amount
+monthly_premium
+status
+issue_date
+term_years
+```
+
+---
+
+### premium_payments
+
+```
+payment_id
+policy_id
+payment_date
+amount
+payment_method
+status
+```
+
+---
+
+# Relationships
+
+```
+Agents
+   |
+agent_id
+   |
+Policies
+   |
+customer_id
+   |
+Customers
+
+Policies
+   |
+policy_id
+   |
+Premium Payments
+```
+
+---
+
+# Dashboard Objective
+
+Create a world-class executive insurance dashboard.
+
+The dashboard should look similar to dashboards used by
+
+* LIC
+* Prudential
+* MetLife
+* New York Life
+* HDFC Life
+* ICICI Prudential
+* Allianz
+* AIA
+* AXA
+
+The dashboard should use modern UI with cards, icons, KPI indicators, trend charts, and interactive filters.
+
+---
+
+# KPIs
+
+### Sales
+
+* Total Policies Sold
+* Active Policies
+* Matured Policies
+* Cancelled Policies
+* Pending Policies
+* Lapsed Policies
+
+---
+
+### Financial
+
+* Total Premium Collected
+* Monthly Premium Revenue
+* Average Premium
+* Average Face Amount
+* Total Face Amount
+* Revenue Growth %
+
+---
+
+### Customers
+
+* Total Customers
+* New Customers
+* Male Customers
+* Female Customers
+* Smoker Customers
+* Non-Smoker Customers
+
+---
+
+### Agents
+
+* Total Agents
+* Active Agents
+* Top Performing Agent
+* Lowest Performing Agent
+* Policies Sold per Agent
+* Revenue Generated per Agent
+
+---
+
+### Payments
+
+* Successful Payments
+* Failed Payments
+* Pending Payments
+* Payment Success Rate
+* Collection Rate
+
+---
+
+### Business Metrics
+
+* Average Policy Term
+* Average Customer Age
+* Average Premium per Customer
+* Customer Retention Rate
+* Premium Collection Efficiency
+* Agent Productivity
+* Regional Performance
+
+---
+
+# Recommended Charts
+
+Executive KPI Cards
+
+* Total Customers
+* Total Policies
+* Total Agents
+* Total Revenue
+* Active Policies
+* Collection Rate
+
+---
+
+Sales Analysis
+
+* Monthly Policy Sales Trend
+* Monthly Revenue Trend
+* Running Revenue
+
+---
+
+Policy Analysis
+
+* Policy Status Distribution
+* Policy Type Distribution
+* Face Amount by Policy Type
+
+---
+
+Customer Analysis
+
+* Gender Distribution
+* Age Distribution
+* Smoker vs Non-Smoker
+* Customer Growth Trend
+
+---
+
+Agent Analysis
+
+* Top 10 Agents by Revenue
+* Top 10 Agents by Policies Sold
+* Revenue by Region
+* Policies by Region
+
+---
+
+Premium Analysis
+
+* Monthly Premium Collection
+* Payment Method Distribution
+* Successful vs Failed Payments
+* Collection Trend
+
+---
+
+Geographical Analysis
+
+* Revenue by State
+* Customers by City
+* Policies by Region
+
+---
+
+Interactive Filters
+
+Create dashboard filters for
+
+* Date
+* Year
+* Quarter
+* Month
+* Region
+* Agent
+* Customer
+* Policy Type
+* Policy Status
+* Gender
+* Smoker
+* Payment Status
+* Payment Method
+
+---
+
+# Calculated Fields
+
+Create all required calculated fields.
+
+Examples
+
+```
+Total Revenue
+SUM([amount])
+
+Total Premium
+SUM([monthly_premium])
+
+Average Premium
+AVG([monthly_premium])
+
+Policy Count
+COUNTD([policy_id])
+
+Customer Count
+COUNTD([customer_id])
+
+Agent Count
+COUNTD([agent_id])
+
+Collection Rate
+Successful Payments / Total Payments
+
+Revenue per Agent
+Revenue / Agent Count
+
+Average Customer Age
+
+DATEDIFF('year',[date_of_birth],TODAY())
+
+Revenue Growth %
+
+Running Total Revenue
+
+Customer Retention Rate
+
+Agent Productivity
+```
+
+---
+
+# Dashboard Design
+
+Use
+
+* Executive KPI cards
+* Rounded corners
+* Professional icons
+* Consistent color palette
+* White background
+* Minimalist design
+* Corporate appearance
+* Responsive layout
+* Modern typography
+* Proper spacing
+* Interactive tooltips
+
+---
+
+# Insights Section
+
+Automatically generate business insights such as
+
+* Best performing region
+* Lowest performing region
+* Highest revenue month
+* Lowest revenue month
+* Top performing agent
+* Highest premium policy
+* Payment success trend
+* Customer growth trend
+* Gender distribution
+* Revenue contribution by policy type
+
+---
+
+# Deliverables
+
+Generate
+
+1. Dashboard wireframe
+2. Dashboard layout
+3. KPI definitions
+4. Calculated fields
+5. Recommended charts
+6. Filter design
+7. Color theme
+8. Dashboard interactions
+9. Business insights
+10. Executive summary
+11. Tableau implementation steps
+12. Best practices for performance optimization
+
+---
+
+# Expected Output
+
+The final dashboard should be **executive-level**, **interactive**, **decision-oriented**, and **presentation-ready**, enabling stakeholders to monitor sales, revenue, customer acquisition, policy performance, payment collections, and agent productivity through a single, visually compelling Tableau dashboard.

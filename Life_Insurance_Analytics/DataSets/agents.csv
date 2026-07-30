@@ -1,0 +1,6 @@
+agent_id,first_name,last_name,email,phone,license_number,region,hire_date
+1,Brandon,Gonzalez,brandon.gonzalez@microsoft.com,(512) 350-3291,LIC-246034,Northeast,2015-11-08
+2,Deborah,Kennedy,deborah.kennedy@gmail.com,(415) 314-1645,LIC-809133,Southeast,2015-10-08
+3,Gabriel,Harvey,gabriel.harvey@morganstanley.com,(682) 581-9172,LIC-889502,Midwest,2017-06-23
+4,Destiny,Carroll,destiny.carroll@microsoft.com,(415) 500-0773,LIC-963843,Southwest,2021-03-26
+5,Owen,Wallace,owen.wallace@microsoft.com,(626) 540-1493,LIC-256920,West,2014-07-23
